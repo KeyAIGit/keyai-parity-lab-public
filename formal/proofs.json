@@ -406,5 +406,13 @@
   {
     "statement": "OrbitSeven.JetLengthAtMarkedPoints",
     "proof": "OrbitSeven.PointJets.weighted_point_length"
+  },
+  {
+    "statement": "OrbitSeven.NormalFieldMinimum",
+    "proof": "OrbitSeven.PrescribedDivisors.normal_field_degree_minimum"
+  },
+  {
+    "statement": "OrbitSeven.WeightedProjectiveDivisor",
+    "proof": "OrbitSeven.PointJets.weighted_projective_iff"
   }
 ]

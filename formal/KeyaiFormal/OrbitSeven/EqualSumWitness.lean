@@ -7,7 +7,7 @@ open scoped nonZeroDivisors
 namespace OrbitSeven.PrescribedDivisors
 open FreePole
 
-private theorem adjoin_inv_eq {K M : Type*} [Field K] [Field M] [Algebra K M] (z : M) :
+theorem adjoin_inv_eq {K M : Type*} [Field K] [Field M] [Algebra K M] (z : M) :
     IntermediateField.adjoin K {z⁻¹} = IntermediateField.adjoin K {z} := by
   have h (t : M) : IntermediateField.adjoin K {t⁻¹} ≤ IntermediateField.adjoin K {t} :=
     IntermediateField.adjoin_le_iff.mpr (Set.singleton_subset_iff.mpr

@@ -74,7 +74,7 @@ private theorem negative_reg {F : W.FunctionField} {m : ℕ} {h₁ : W.a₁=0} {
     have hmap := map_neg (incl W.a₄ W.a₆) g
     rw [hmap,map_neg,neg_mul,hg]⟩
 
-private theorem ne_one_of_minus_value {F : W.FunctionField} {Q : W.Point}
+theorem ne_one_of_minus_value {F : W.FunctionField} {Q : W.Point}
     (v : HasFiniteValue W F (-1) Q) : F≠1 := by
   rintro rfl
   cases Q with

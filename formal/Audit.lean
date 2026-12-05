@@ -235,4 +235,10 @@ example : OrbitSeven.FinitePolarDichotomy := @OrbitSeven.PrescribedDivisors.pola
 example : OrbitSeven.JetLengthAtMarkedPoints := @OrbitSeven.PointJets.weighted_point_length
 #print axioms OrbitSeven.PointJets.weighted_point_length
 
+example : OrbitSeven.NormalFieldMinimum := @OrbitSeven.PrescribedDivisors.normal_field_degree_minimum
+#print axioms OrbitSeven.PrescribedDivisors.normal_field_degree_minimum
+
+example : OrbitSeven.WeightedProjectiveDivisor := @OrbitSeven.PointJets.weighted_projective_iff
+#print axioms OrbitSeven.PointJets.weighted_projective_iff
+
 end ParityLabAudit

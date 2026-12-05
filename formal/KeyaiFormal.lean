@@ -52,3 +52,6 @@ import KeyaiFormal.OrbitSeven.TwoSidedStatements
 import KeyaiFormal.OrbitSeven.EqualSumStatements
 import KeyaiFormal.OrbitSeven.PolarStatements
 import KeyaiFormal.OrbitSeven.FiniteAndJetStatements
+import KeyaiFormal.OrbitSeven.NormalAndWeightedStatements
+import KeyaiFormal.OrbitSeven.QuadraticFractions
+import KeyaiFormal.OrbitSeven.QuadraticNormality
