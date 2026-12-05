@@ -169,4 +169,10 @@ example : OrbitSeven.SeparatorLineHorizontal := @OrbitSeven.separator_line_horiz
 example : OrbitSeven.ExactSeven := @OrbitSeven.separator_exact_seven
 #print axioms OrbitSeven.separator_exact_seven
 
+example : OrbitSeven.MarkedMinimum := @OrbitSeven.order_seven_minimum
+#print axioms OrbitSeven.order_seven_minimum
+
+example : OrbitSeven.NonzeroJMinimum := @OrbitSeven.nonzero_j_exact_seven
+#print axioms OrbitSeven.nonzero_j_exact_seven
+
 end ParityLabAudit

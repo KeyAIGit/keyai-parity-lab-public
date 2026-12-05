@@ -318,5 +318,13 @@
   {
     "statement": "OrbitSeven.ExactSeven",
     "proof": "OrbitSeven.separator_exact_seven"
+  },
+  {
+    "statement": "OrbitSeven.MarkedMinimum",
+    "proof": "OrbitSeven.order_seven_minimum"
+  },
+  {
+    "statement": "OrbitSeven.NonzeroJMinimum",
+    "proof": "OrbitSeven.nonzero_j_exact_seven"
   }
 ]

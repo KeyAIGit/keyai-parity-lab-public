@@ -28,3 +28,5 @@ import KeyaiFormal.SignWeights
 import KeyaiFormal.OrbitSeven.Statements
 import KeyaiFormal.OrbitSeven.OddProjection
 import KeyaiFormal.OrbitSeven.ExactSeven
+import KeyaiFormal.OrbitSeven.MarkedStatements
+import KeyaiFormal.OrbitSeven.NonzeroJ
