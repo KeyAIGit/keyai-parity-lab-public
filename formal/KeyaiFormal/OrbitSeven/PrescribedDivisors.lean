@@ -57,7 +57,7 @@ theorem zero_of_denominator_ideals {Q : W.Point} (hQ : Q≠0)
       ⟨b,by change φ b=φ a*F⁻¹; rw [e,mul_assoc,mul_inv_cancel₀ hF,mul_one]⟩
     exact ⟨a,b,nb,e.trans (mul_comm ..),by rw [zero_mul]; exact hzero ha⟩
 
-private theorem mobius_at_zero {x y : K} {p : W.Nonsingular x y} {F : W.FunctionField}
+theorem mobius_at_zero {x y : K} {p : W.Nonsingular x y} {F : W.FunctionField}
     (h : At W p F 0) : At W p ((1-F)/(1+F)) 1 := by
   obtain ⟨a,b,hn,he,ez⟩ := h
   let φ := algebraMap W.CoordinateRing W.FunctionField
@@ -73,7 +73,7 @@ private theorem mobius_at_zero {x y : K} {p : W.Nonsingular x y} {F : W.Function
     rw [map_sub,map_add,he]; field_simp
   · rw [map_sub,map_add,hv,sub_zero,add_zero,one_mul]
 
-private theorem mobius_at_pole {x y : K} {p : W.Nonsingular x y} {F : W.FunctionField}
+theorem mobius_at_pole {x y : K} {p : W.Nonsingular x y} {F : W.FunctionField}
     (hF : F≠0) (h : At W p F⁻¹ 0) : At W p ((1-F)/(1+F)) (-1) := by
   have ha := mobius_at_zero W h
   have hsym : (1-F)/(1+F) = -((1-F⁻¹)/(1+F⁻¹)) := by

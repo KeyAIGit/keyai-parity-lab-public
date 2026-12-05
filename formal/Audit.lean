@@ -244,4 +244,19 @@ example : OrbitSeven.WeightedProjectiveDivisor := @OrbitSeven.PointJets.weighted
 example : OrbitSeven.SmoothFieldMinimum := @OrbitSeven.PrescribedDivisors.smooth_field_degree_minimum
 #print axioms OrbitSeven.PrescribedDivisors.smooth_field_degree_minimum
 
+example : OrbitSeven.ArbitraryGroupPoleMinimum := @OrbitSeven.PrescribedDivisors.unrestricted_polar_length
+#print axioms OrbitSeven.PrescribedDivisors.unrestricted_polar_length
+
+example : OrbitSeven.ArbitraryGroupFieldMinimum := @OrbitSeven.PrescribedDivisors.unrestricted_field_degree
+#print axioms OrbitSeven.PrescribedDivisors.unrestricted_field_degree
+
+example : OrbitSeven.ArbitraryGroupJointWitness := @OrbitSeven.PrescribedDivisors.simultaneous_minimum
+#print axioms OrbitSeven.PrescribedDivisors.simultaneous_minimum
+
+example : OrbitSeven.RationalTripleSeparator := @OrbitSeven.rational_triple_separator_checked
+#print axioms OrbitSeven.rational_triple_separator_checked
+
+example : OrbitSeven.SplitPolarDegree := @OrbitSeven.PrescribedDivisors.rank_eq_max_of_split_poles
+#print axioms OrbitSeven.PrescribedDivisors.rank_eq_max_of_split_poles
+
 end ParityLabAudit

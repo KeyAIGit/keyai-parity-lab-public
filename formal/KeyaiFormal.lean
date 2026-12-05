@@ -56,3 +56,5 @@ import KeyaiFormal.OrbitSeven.NormalAndWeightedStatements
 import KeyaiFormal.OrbitSeven.QuadraticFractions
 import KeyaiFormal.OrbitSeven.QuadraticNormality
 import KeyaiFormal.OrbitSeven.SmoothFieldStatements
+import KeyaiFormal.OrbitSeven.ArbitraryGroupStatements
+import KeyaiFormal.OrbitSeven.ResidualExamples

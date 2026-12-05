@@ -9,7 +9,7 @@ open FreePole
 
 variable {K : Type*} [Field K] [CharZero K] (W : Affine K)
 
-private theorem span_sum_diff (f g : W.CoordinateRing) :
+theorem span_sum_diff (f g : W.CoordinateRing) :
     Ideal.span {f-g} ⊔ Ideal.span {f+g} = Ideal.span {f} ⊔ Ideal.span {g} := by
   let A := Ideal.span {f} ⊔ (Ideal.span {g} : Ideal W.CoordinateRing)
   let B := Ideal.span {f-g} ⊔ (Ideal.span {f+g} : Ideal W.CoordinateRing)

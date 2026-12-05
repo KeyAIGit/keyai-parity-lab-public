@@ -28,7 +28,7 @@ theorem norm_degree_neg (f : W.CoordinateRing) :
   · rw [hf,mul_zero]
   · rw [Polynomial.natDegree_mul hu.ne_zero hf,Polynomial.natDegree_eq_zero_of_isUnit hu,zero_add]
 
-private theorem norm_degree_double (f : W.CoordinateRing) :
+theorem norm_degree_double (f : W.CoordinateRing) :
     (Algebra.norm K[X] (f+f)).natDegree = (Algebra.norm K[X] f).natDegree := by
   rw [← two_mul,map_mul]
   have ht : IsUnit (2 : W.CoordinateRing) := by

@@ -418,5 +418,25 @@
   {
     "statement": "OrbitSeven.SmoothFieldMinimum",
     "proof": "OrbitSeven.PrescribedDivisors.smooth_field_degree_minimum"
+  },
+  {
+    "statement": "OrbitSeven.ArbitraryGroupPoleMinimum",
+    "proof": "OrbitSeven.PrescribedDivisors.unrestricted_polar_length"
+  },
+  {
+    "statement": "OrbitSeven.ArbitraryGroupFieldMinimum",
+    "proof": "OrbitSeven.PrescribedDivisors.unrestricted_field_degree"
+  },
+  {
+    "statement": "OrbitSeven.ArbitraryGroupJointWitness",
+    "proof": "OrbitSeven.PrescribedDivisors.simultaneous_minimum"
+  },
+  {
+    "statement": "OrbitSeven.RationalTripleSeparator",
+    "proof": "OrbitSeven.rational_triple_separator_checked"
+  },
+  {
+    "statement": "OrbitSeven.SplitPolarDegree",
+    "proof": "OrbitSeven.PrescribedDivisors.rank_eq_max_of_split_poles"
   }
 ]
