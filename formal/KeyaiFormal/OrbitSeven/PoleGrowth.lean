@@ -63,13 +63,13 @@ private theorem mul_uniform {ι : Type*} [Fintype ι] (u : E) (hu : u≠0)
   rw [mul_zero,Finset.mul_sum,← hc]
   exact Finset.sum_congr rfl (fun i _ => by rw [Algebra.smul_def,Algebra.smul_def]; ring)
 
-variable {K : Type*} [Field K] [CharZero K] (W : Affine K)
+variable {K : Type*} [Field K] (W : Affine K)
 variable (h₁ : W.a₁=0) (h₂ : W.a₂=0) (h₃ : W.a₃=0)
 
 include h₁ h₂ h₃ in
 /-- The degree over the simple function field is bounded by the common pole
 budget for numerator and denominator, without coprimality hypotheses. -/
-theorem rank_ratio_le {u v : W.CoordinateRing} (hv : v≠0) (d : ℕ)
+theorem rank_ratio_le_of_two_ne_zero (h2 : (2:K)≠0) {u v : W.CoordinateRing} (hv : v≠0) (d : ℕ)
     (huD : (Algebra.norm K[X] u).natDegree ≤ d)
     (hvD : (Algebra.norm K[X] v).natDegree ≤ d)
     (ht : Transcendental K (algebraMap _ W.FunctionField u / algebraMap _ W.FunctionField v)) :
@@ -115,7 +115,7 @@ theorem rank_ratio_le {u v : W.CoordinateRing} (hv : v≠0) (d : ℕ)
     field_simp
   have hBound (p : Fin (d+1) × Fin (k+1)) :
       HasPoleAtMost W h₁ h₂ h₃ (s p) (N+k*d) := by
-    rw [pole_iff_norm_degree]
+    rw [pole_iff_norm_degree_of_two_ne_zero W h₁ h₂ h₃ h2]
     apply degree_le_natDegree.trans
     apply WithBot.coe_le_coe.mpr
     change (Algebra.norm K[X] (s p)).natDegree ≤ N+k*d
@@ -132,10 +132,19 @@ theorem rank_ratio_le {u v : W.CoordinateRing} (hv : v≠0) (d : ℕ)
     calc
       _ ≤ N + (p.2.val*d+(k-p.2.val)*d) := by omega
       _ = _ := by rw [← add_mul,q]
-  have hcard := bounded_family_card W h₁ h₂ h₃ (N+k*d) s hs hBound
+  have hcard := bounded_family_card_of_two_ne_zero W h₁ h₂ h₃ h2 (N+k*d) s hs hBound
   simp only [Fintype.card_prod,Fintype.card_fin] at hcard
   dsimp only [k] at hcard
   nlinarith
+
+theorem rank_ratio_le {K : Type*} [Field K] [CharZero K] (W : Affine K)
+    (h₁ : W.a₁=0) (h₂ : W.a₂=0) (h₃ : W.a₃=0) {u v : W.CoordinateRing} (hv : v≠0) (d : ℕ)
+    (huD : (Algebra.norm K[X] u).natDegree ≤ d)
+    (hvD : (Algebra.norm K[X] v).natDegree ≤ d)
+    (ht : Transcendental K (algebraMap _ W.FunctionField u / algebraMap _ W.FunctionField v)) :
+    Module.rank (IntermediateField.adjoin K {algebraMap _ W.FunctionField u / algebraMap _ W.FunctionField v})
+      W.FunctionField ≤ (d:Cardinal) :=
+  rank_ratio_le_of_two_ne_zero W h₁ h₂ h₃ (by norm_num) hv d huD hvD ht
 
 end PoleGrowth
 end OrbitSeven

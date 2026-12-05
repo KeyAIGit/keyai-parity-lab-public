@@ -62,8 +62,9 @@ private theorem pole_zero_section {f : W.CoordinateRing} (hf : f≠0)
   have hp' := eq_C_of_natDegree_eq_zero hd
   exact ⟨p.coeff 0,fun e => hp (by rw [hp',e,map_zero]),by rw [←hp']⟩
 
+omit [CharZero K] in
 /-- Exact pole degree, including order zero, has a unit leading germ. -/
-theorem infinity_scaled_unit {f : W.CoordinateRing} (hf : f≠0) :
+theorem infinity_scaled_unit_of_two_ne_zero (h2 : (2:K)≠0) {f : W.CoordinateRing} (hf : f≠0) :
     ∃ u : (Germ W.a₄ W.a₆)ˣ, incl _ _ (u:_) =
       T W.a₄ W.a₆^(Algebra.norm K[X] f).natDegree * restrictAffine W h₁ h₂ h₃ f := by
   have n0 := Algebra.norm_ne_zero_iff_of_basis (CoordinateRing.basis W) |>.mpr hf
@@ -77,9 +78,14 @@ theorem infinity_scaled_unit {f : W.CoordinateRing} (hf : f≠0) :
     simp only [restrictAffine,CoordinateRing.mk,AdjoinRoot.lift_mk,eval₂_C,coe_eval₂RingHom]
   | succ d =>
     apply scaled_unit_succ W h₁ h₂ h₃
-    · rw [pole_iff_norm_degree,degree_eq_natDegree n0,hN]
-    · rw [pole_iff_norm_degree,degree_eq_natDegree n0,hN]
+    · rw [pole_iff_norm_degree_of_two_ne_zero W h₁ h₂ h₃ h2,degree_eq_natDegree n0,hN]
+    · rw [pole_iff_norm_degree_of_two_ne_zero W h₁ h₂ h₃ h2,degree_eq_natDegree n0,hN]
       exact_mod_cast Nat.not_succ_le_self d
+
+theorem infinity_scaled_unit {f : W.CoordinateRing} (hf : f≠0) :
+    ∃ u : (Germ W.a₄ W.a₆)ˣ, incl _ _ (u:_) =
+      T W.a₄ W.a₆^(Algebra.norm K[X] f).natDegree * restrictAffine W h₁ h₂ h₃ f :=
+  infinity_scaled_unit_of_two_ne_zero W h₁ h₂ h₃ (by norm_num) hf
 
 /-- A quotient with equal numerator and denominator norm degrees extends to
 a unit at infinity. The denominator is invertible on the punctured local chart. -/

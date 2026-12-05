@@ -6,6 +6,10 @@ The Fourier transfer bounds assume explicit cancellation estimates. The abstract
 
 The source derives from the ParityLab formal tree. The edition preserves declaration names and proof terms for the included results. It omits experimental interfaces and internal workflow commentary. Parts of the symmetry, character-transfer, slope-cocycle, window and majority-vote developments incorporate earlier project working proofs. The accepted propositions document mathematical correctness within Lean; claims of independent novelty or real-world cryptographic efficacy require separate evidence.
 
+## Canonical scalar parity on an odd-order subgroup
+
+The exact bit at the identity is imposed through its local-ring residue. The results give lower bounds for rational field degree, expression depth and the number of successes, including a separate result for decisions based on rational equality tests. The numerical specialization assumes the public generator order given in SEC 2. [Types](KeyaiFormal/OrbitSeven/CanonicalParityStatements.lean) · [Bit values](KeyaiFormal/OrbitSeven/CanonicalBitEncoding.lean) · [Full distribution](KeyaiFormal/OrbitSeven/StandardAgreementThreshold.lean) · [Russian explanation](../proofs/canonical-scalar-parity.md)
+
 ## Identities for signs of least nonnegative residues under a cubic unit
 
 | Proposition | Proof |

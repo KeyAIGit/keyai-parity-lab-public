@@ -58,3 +58,4 @@ import KeyaiFormal.OrbitSeven.QuadraticNormality
 import KeyaiFormal.OrbitSeven.SmoothFieldStatements
 import KeyaiFormal.OrbitSeven.ArbitraryGroupStatements
 import KeyaiFormal.OrbitSeven.ResidualExamples
+import KeyaiFormal.OrbitSeven.CanonicalParityStatements

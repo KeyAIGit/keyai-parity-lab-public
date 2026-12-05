@@ -68,7 +68,7 @@ theorem polynomial_of_square_times_squarefree (h : K[X]) (hsq : Squarefree h) (s
 
 /-- Over the rational function field, integral conjugates in a quadratic
 presentation force both rational coefficients to be polynomials. -/
-theorem coefficients_of_integral_conjugates [CharZero K] {M : Type*} [Field M]
+theorem coefficients_of_integral_conjugates_of_two_ne_zero (h2 : (2:K)≠0) {M : Type*} [Field M]
     [Algebra (RatFunc K) M] [Algebra K[X] M] [IsScalarTower K[X] (RatFunc K) M]
     (h : K[X]) (hsq : Squarefree h) (y : M) (hy : y^2=algebraMap K[X] M h)
     (r s : RatFunc K)
@@ -80,15 +80,13 @@ theorem coefficients_of_integral_conjugates [CharZero K] {M : Type*} [Field M]
   let ψ := algebraMap K[X] M
   let χ := algebraMap K[X] (RatFunc K)
   have tower (c : K[X]) : φ (χ c)=ψ c := (IsScalarTower.algebraMap_apply K[X] (RatFunc K) M c).symm
-  haveI : CharZero (RatFunc K) := charZero_of_injective_algebraMap (algebraMap K (RatFunc K)).injective
-  haveI : CharZero M := charZero_of_injective_algebraMap φ.injective
   have ha : IsIntegral K[X] (2*φ r) := by
     convert! hplus.add hminus using 1
     dsimp [φ]
     ring
   have inv2 : ψ (C (2:K)⁻¹) * 2 = 1 := by
     have e : ψ (C (2:K)⁻¹) * ψ (C (2:K)) = 1 := by
-      rw [←map_mul,←map_mul,inv_mul_cancel₀ (by norm_num),map_one,map_one]
+      rw [←map_mul,←map_mul,inv_mul_cancel₀ h2,map_one,map_one]
     simpa only [map_ofNat] using e
   have hr : IsIntegral K[X] (φ r) := by
     have hhalf : IsIntegral K[X] (ψ (C (2:K)⁻¹)) := isIntegral_algebraMap
@@ -103,5 +101,15 @@ theorem coefficients_of_integral_conjugates [CharZero K] {M : Type*} [Field M]
     polynomial_of_square_times_squarefree h hsq s
       (IsIntegrallyClosed.isIntegral_iff.mp ((isIntegral_algebraMap_iff φ.injective).mp hs))⟩
 
+
+theorem coefficients_of_integral_conjugates [CharZero K] {M : Type*} [Field M]
+    [Algebra (RatFunc K) M] [Algebra K[X] M] [IsScalarTower K[X] (RatFunc K) M]
+    (h : K[X]) (hsq : Squarefree h) (y : M) (hy : y^2=algebraMap K[X] M h)
+    (r s : RatFunc K)
+    (hplus : IsIntegral K[X] (algebraMap (RatFunc K) M r + algebraMap _ M s*y))
+    (hminus : IsIntegral K[X] (algebraMap (RatFunc K) M r - algebraMap _ M s*y)) :
+    (∃ a : K[X], algebraMap K[X] (RatFunc K) a=r) ∧
+      (∃ b : K[X], algebraMap K[X] (RatFunc K) b=s) :=
+  coefficients_of_integral_conjugates_of_two_ne_zero (by norm_num) h hsq y hy r s hplus hminus
 
 end OrbitSeven.QuadraticNormality

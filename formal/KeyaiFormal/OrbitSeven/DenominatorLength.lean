@@ -78,7 +78,7 @@ theorem length_denominator_add_base (a b : W.CoordinateRing) (hb : b ≠ 0) :
   rw [add_comm,peq]
   exact finrank_quotient_span_eq_natDegree_norm (CoordinateRing.basis W) hb
 
-private theorem subtract_one_denominator (F : W.FunctionField) :
+theorem subtract_one_denominator (F : W.FunctionField) :
     denominatorIdeal W (F-1) = denominatorIdeal W F := by
   ext x
   change (∃ a, algebraMap W.CoordinateRing W.FunctionField a = algebraMap _ _ x * (F-1)) ↔ _
@@ -92,7 +92,7 @@ private theorem subtract_one_denominator (F : W.FunctionField) :
     rw [map_sub,ha]
     ring
 
-private theorem inverse_denominator_at_value {F : W.FunctionField} (hF : F ≠ 1)
+theorem inverse_denominator_at_value {F : W.FunctionField} (hF : F ≠ 1)
     {x y : K} (p : W.Nonsingular x y) [DecidableEq K] (hv : HasFiniteValue W F 1 (.some _ _ p)) :
     denominatorIdeal W (F-1)⁻¹ ≤ pointIntegralIdeal W (.some _ _ p) := by
   let φ := algebraMap W.CoordinateRing W.FunctionField
@@ -109,7 +109,7 @@ private theorem inverse_denominator_at_value {F : W.FunctionField} (hF : F ≠ 1
   rw [← eval_kernel_eq_pointIdeal W p,RingHom.mem_ker]
   exact (mul_eq_zero.mp eq.symm).resolve_right hb
 
-private theorem finite_denominator_quot (a b : W.CoordinateRing) (hb : b ≠ 0) :
+theorem finite_denominator_quot (a b : W.CoordinateRing) (hb : b ≠ 0) :
     Module.Finite K (W.CoordinateRing ⧸ denominatorIdeal W (algebraMap _ _ a / algebraMap _ _ b)) := by
   have le : Ideal.span {b} ≤ denominatorIdeal W (algebraMap _ _ a / algebraMap _ _ b) :=
     (Ideal.span_singleton_le_iff_mem _).mpr ((mem_denominator_ratio W hb).mpr (dvd_mul_left b a))

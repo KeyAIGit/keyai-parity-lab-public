@@ -259,4 +259,34 @@ example : OrbitSeven.RationalTripleSeparator := @OrbitSeven.rational_triple_sepa
 example : OrbitSeven.SplitPolarDegree := @OrbitSeven.PrescribedDivisors.rank_eq_max_of_split_poles
 #print axioms OrbitSeven.PrescribedDivisors.rank_eq_max_of_split_poles
 
+example : OrbitSeven.ExactSignPolarBound := @OrbitSeven.InfinityFibre.canonical_exact_lower
+#print axioms OrbitSeven.InfinityFibre.canonical_exact_lower
+
+example : OrbitSeven.EvenExactSignFieldBound := @OrbitSeven.InfinityFibre.canonical_even_rank_lower
+#print axioms OrbitSeven.InfinityFibre.canonical_even_rank_lower
+
+example : OrbitSeven.SignAgreementBound := @OrbitSeven.CanonicalAgreement.full_le_twice_degree
+#print axioms OrbitSeven.CanonicalAgreement.full_le_twice_degree
+
+example : OrbitSeven.StandardSignDepthBound := @OrbitSeven.StandardOrder.exact_sign_depth
+#print axioms OrbitSeven.StandardOrder.exact_sign_depth
+
+example : OrbitSeven.ExactBitFieldBound := @OrbitSeven.InfinityFibre.bit_rank_lower
+#print axioms OrbitSeven.InfinityFibre.bit_rank_lower
+
+example : OrbitSeven.StandardBitDepthBound := @OrbitSeven.StandardOrder.exact_bit_depth
+#print axioms OrbitSeven.StandardOrder.exact_bit_depth
+
+example : OrbitSeven.RawBitAgreementBound := @OrbitSeven.CanonicalAgreement.full_bits_le_of_depth
+#print axioms OrbitSeven.CanonicalAgreement.full_bits_le_of_depth
+
+example : OrbitSeven.StandardBitMajorityDepthBound := @OrbitSeven.StandardOrder.raw_bit_majority_depth
+#print axioms OrbitSeven.StandardOrder.raw_bit_majority_depth
+
+example : OrbitSeven.EqualityFlagAgreementBound := @OrbitSeven.FibreObservation.canonical_equality_flags_bound
+#print axioms OrbitSeven.FibreObservation.canonical_equality_flags_bound
+
+example : OrbitSeven.AdaptiveEqualityAgreementBound := @OrbitSeven.FibreObservation.canonical_adaptive_equality_bound
+#print axioms OrbitSeven.FibreObservation.canonical_adaptive_equality_bound
+
 end ParityLabAudit

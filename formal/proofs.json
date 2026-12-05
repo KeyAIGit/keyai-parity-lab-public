@@ -438,5 +438,45 @@
   {
     "statement": "OrbitSeven.SplitPolarDegree",
     "proof": "OrbitSeven.PrescribedDivisors.rank_eq_max_of_split_poles"
+  },
+  {
+    "statement": "OrbitSeven.ExactSignPolarBound",
+    "proof": "OrbitSeven.InfinityFibre.canonical_exact_lower"
+  },
+  {
+    "statement": "OrbitSeven.EvenExactSignFieldBound",
+    "proof": "OrbitSeven.InfinityFibre.canonical_even_rank_lower"
+  },
+  {
+    "statement": "OrbitSeven.SignAgreementBound",
+    "proof": "OrbitSeven.CanonicalAgreement.full_le_twice_degree"
+  },
+  {
+    "statement": "OrbitSeven.StandardSignDepthBound",
+    "proof": "OrbitSeven.StandardOrder.exact_sign_depth"
+  },
+  {
+    "statement": "OrbitSeven.ExactBitFieldBound",
+    "proof": "OrbitSeven.InfinityFibre.bit_rank_lower"
+  },
+  {
+    "statement": "OrbitSeven.StandardBitDepthBound",
+    "proof": "OrbitSeven.StandardOrder.exact_bit_depth"
+  },
+  {
+    "statement": "OrbitSeven.RawBitAgreementBound",
+    "proof": "OrbitSeven.CanonicalAgreement.full_bits_le_of_depth"
+  },
+  {
+    "statement": "OrbitSeven.StandardBitMajorityDepthBound",
+    "proof": "OrbitSeven.StandardOrder.raw_bit_majority_depth"
+  },
+  {
+    "statement": "OrbitSeven.EqualityFlagAgreementBound",
+    "proof": "OrbitSeven.FibreObservation.canonical_equality_flags_bound"
+  },
+  {
+    "statement": "OrbitSeven.AdaptiveEqualityAgreementBound",
+    "proof": "OrbitSeven.FibreObservation.canonical_adaptive_equality_bound"
   }
 ]

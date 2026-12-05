@@ -7,11 +7,12 @@ open WeierstrassCurve WeierstrassCurve.Affine Polynomial
 open scoped Polynomial.Bivariate RatFunc
 namespace OrbitSeven.QuadraticNormality
 open QuadraticFractions FreePole
-variable {K : Type*} [Field K] [CharZero K] (W : Affine K)
+variable {K : Type*} [Field K] (W : Affine K)
 
 /-- The coordinate ring of a smooth short Weierstrass curve is integrally
 closed, by the explicit quadratic presentation over the abscissa line. -/
-theorem smooth_affine_normal [W.IsElliptic] (h₁ : W.a₁=0) (h₂ : W.a₂=0) (h₃ : W.a₃=0) :
+theorem smooth_affine_normal_of_two_ne_zero [W.IsElliptic] (h2 : (2:K)≠0)
+    (h₁ : W.a₁=0) (h₂ : W.a₂=0) (h₃ : W.a₃=0) :
     IsIntegrallyClosed W.CoordinateRing := by
   classical
   letI := Module.Free.of_basis (CoordinateRing.basis W)
@@ -56,10 +57,15 @@ theorem smooth_affine_normal [W.IsElliptic] (h₁ : W.a₁=0) (h₂ : W.a₂=0) 
     change _ = (_ + _ * c y)/_
     rw [cy]
     ring
-  obtain ⟨⟨a,ea⟩,⟨b,eb⟩⟩ := coefficients_of_integral_conjugates h (short_cubic_squarefree W h₁ h₂ h₃)
+  obtain ⟨⟨a,ea⟩,⟨b,eb⟩⟩ := coefficients_of_integral_conjugates_of_two_ne_zero h2 h (short_cubic_squarefree W h₁ h₂ h₃)
     y hy r s (eF.symm ▸ intF) (cref.symm ▸ intF.map c.toAlgHom)
   refine ⟨a • (1:W.CoordinateRing) + b • CoordinateRing.mk W Y,?_⟩
   rw [←eF,←ea,←eb,tower,tower,CoordinateRing.smul,CoordinateRing.smul,mul_one,map_add,map_mul]
   rfl
+
+theorem smooth_affine_normal {K : Type*} [Field K] [CharZero K] (W : Affine K)
+    [W.IsElliptic] (h₁ : W.a₁=0) (h₂ : W.a₂=0) (h₃ : W.a₃=0) :
+    IsIntegrallyClosed W.CoordinateRing :=
+  smooth_affine_normal_of_two_ne_zero W (by norm_num) h₁ h₂ h₃
 
 end OrbitSeven.QuadraticNormality
