@@ -346,5 +346,17 @@
   {
     "statement": "OrbitSeven.RationalLineCount",
     "proof": "OrbitSeven.ncard_rational_exceptional"
+  },
+  {
+    "statement": "OrbitSeven.PairedMinimum",
+    "proof": "OrbitSeven.paired_interpolation_exact"
+  },
+  {
+    "statement": "OrbitSeven.NormPoleFiltration",
+    "proof": "OrbitSeven.pole_iff_norm_degree"
+  },
+  {
+    "statement": "OrbitSeven.FreeMinimum",
+    "proof": "OrbitSeven.FreePole.free_separator_iff"
   }
 ]

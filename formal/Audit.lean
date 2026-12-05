@@ -190,4 +190,13 @@ example : OrbitSeven.OrderedMinimum := @OrbitSeven.ordered_minimum_seven
 example : OrbitSeven.RationalLineCount := @OrbitSeven.ncard_rational_exceptional
 #print axioms OrbitSeven.ncard_rational_exceptional
 
+example : OrbitSeven.PairedMinimum := @OrbitSeven.paired_interpolation_exact
+#print axioms OrbitSeven.paired_interpolation_exact
+
+example : OrbitSeven.NormPoleFiltration := @OrbitSeven.pole_iff_norm_degree
+#print axioms OrbitSeven.pole_iff_norm_degree
+
+example : OrbitSeven.FreeMinimum := @OrbitSeven.FreePole.free_separator_iff
+#print axioms OrbitSeven.FreePole.free_separator_iff
+
 end ParityLabAudit

@@ -37,3 +37,6 @@ import KeyaiFormal.OrbitSeven.GeneratorInvariant
 import KeyaiFormal.OrbitSeven.MarkedExtension
 import KeyaiFormal.OrbitSeven.RotationSplitting
 import KeyaiFormal.OrbitSeven.RationalLines
+import KeyaiFormal.OrbitSeven.InterpolationStatements
+import KeyaiFormal.OrbitSeven.WeightedPole
+import KeyaiFormal.OrbitSeven.FreePoleMinimum
