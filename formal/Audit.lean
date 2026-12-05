@@ -175,4 +175,7 @@ example : OrbitSeven.MarkedMinimum := @OrbitSeven.order_seven_minimum
 example : OrbitSeven.NonzeroJMinimum := @OrbitSeven.nonzero_j_exact_seven
 #print axioms OrbitSeven.nonzero_j_exact_seven
 
+example : OrbitSeven.GeometricPoleCounts := @OrbitSeven.geometric_counts
+#print axioms OrbitSeven.geometric_counts
+
 end ParityLabAudit

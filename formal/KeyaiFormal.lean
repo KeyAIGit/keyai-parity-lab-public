@@ -30,3 +30,5 @@ import KeyaiFormal.OrbitSeven.OddProjection
 import KeyaiFormal.OrbitSeven.ExactSeven
 import KeyaiFormal.OrbitSeven.MarkedStatements
 import KeyaiFormal.OrbitSeven.NonzeroJ
+import KeyaiFormal.OrbitSeven.CountStatements
+import KeyaiFormal.OrbitSeven.GeometricCounts

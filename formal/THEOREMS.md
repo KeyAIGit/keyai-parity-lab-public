@@ -223,4 +223,6 @@ The preceding index covers the 73 historical declarations. The aggregate audit a
 
 The two marked-point results have separate [statement types](KeyaiFormal/OrbitSeven/MarkedStatements.lean). For any point P of order seven the least pole order is three if P and 2P have the same ordinate, and seven otherwise. On a smooth short curve of nonzero j-invariant the least order is always seven. [Marked-point proof](KeyaiFormal/OrbitSeven/OrderSevenMinimum.lean) · [Nonzero j-invariant](KeyaiFormal/OrbitSeven/NonzeroJ.lean)
 
+Over an algebraically closed field of characteristic zero, a smooth short curve with j=0 has exactly two subgroups with minimum three and six with minimum seven. The proof also counts all eight cyclic subgroups and all 49 points killed by seven. [Exact counts](KeyaiFormal/OrbitSeven/CountStatements.lean) · [Proof](KeyaiFormal/OrbitSeven/GeometricCounts.lean)
+
 The four coordinate-level types and their hypotheses are in [Statements.lean](KeyaiFormal/OrbitSeven/Statements.lean). The [mathematical note](../proofs/opposite-triples.md) explains why the position of the pole matters.

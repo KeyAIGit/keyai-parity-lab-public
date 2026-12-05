@@ -326,5 +326,9 @@
   {
     "statement": "OrbitSeven.NonzeroJMinimum",
     "proof": "OrbitSeven.nonzero_j_exact_seven"
+  },
+  {
+    "statement": "OrbitSeven.GeometricPoleCounts",
+    "proof": "OrbitSeven.geometric_counts"
   }
 ]
