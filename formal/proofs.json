@@ -358,5 +358,9 @@
   {
     "statement": "OrbitSeven.FreeMinimum",
     "proof": "OrbitSeven.FreePole.free_separator_iff"
+  },
+  {
+    "statement": "OrbitSeven.PrimeCosetMinimum",
+    "proof": "OrbitSeven.prime_coset_minimum"
   }
 ]

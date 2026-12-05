@@ -229,4 +229,6 @@ The threshold is invariant under changing generators and under extending scalars
 
 The finite paired-interpolation theorem identifies the exact bound for any finite collection with distinct abscissas and nonzero ordinates. The norm-filtration theorem identifies the pole bound on every affine section with the degree bound on its norm. With poles allowed anywhere, the minimum function-field degree on the original order-seven marking is exactly three. [Statement types](KeyaiFormal/OrbitSeven/InterpolationStatements.lean) · [Paired interpolation](KeyaiFormal/OrbitSeven/PairedInterpolation.lean) · [Norm filtration](KeyaiFormal/OrbitSeven/WeightedPole.lean) · [Free-pole theorem](KeyaiFormal/OrbitSeven/FreePoleMinimum.lean)
 
+For every prime q≥5, separating the two index-two multiplicative cosets of indices on a marked cyclic subgroup has minimum rational-map degree (q−1)/2 with unrestricted poles. The two bounds use the same function-field invariant. [Statement](KeyaiFormal/OrbitSeven/PrimeStatements.lean) · [Proof](KeyaiFormal/OrbitSeven/PrimeCosetMinimum.lean)
+
 The four coordinate-level types and their hypotheses are in [Statements.lean](KeyaiFormal/OrbitSeven/Statements.lean). The [mathematical note](../proofs/opposite-triples.md) explains why the position of the pole matters.

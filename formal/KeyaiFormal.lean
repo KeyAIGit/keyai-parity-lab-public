@@ -40,3 +40,7 @@ import KeyaiFormal.OrbitSeven.RationalLines
 import KeyaiFormal.OrbitSeven.InterpolationStatements
 import KeyaiFormal.OrbitSeven.WeightedPole
 import KeyaiFormal.OrbitSeven.FreePoleMinimum
+import KeyaiFormal.OrbitSeven.RationalExample
+import KeyaiFormal.OrbitSeven.InfinityDegree
+import KeyaiFormal.OrbitSeven.PrimeStatements
+import KeyaiFormal.OrbitSeven.PrimeCosetMinimum

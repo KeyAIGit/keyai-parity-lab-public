@@ -199,4 +199,7 @@ example : OrbitSeven.NormPoleFiltration := @OrbitSeven.pole_iff_norm_degree
 example : OrbitSeven.FreeMinimum := @OrbitSeven.FreePole.free_separator_iff
 #print axioms OrbitSeven.FreePole.free_separator_iff
 
+example : OrbitSeven.PrimeCosetMinimum := @OrbitSeven.prime_coset_minimum
+#print axioms OrbitSeven.prime_coset_minimum
+
 end ParityLabAudit
