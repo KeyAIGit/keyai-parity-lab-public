@@ -302,5 +302,17 @@
   {
     "statement": "KeyaiFormal.SignWeights.IncompatibleWeightsStatement",
     "proof": "KeyaiFormal.SignWeights.incompatibleWeights"
+  },
+  {
+    "statement": "OrbitSeven.RationalOddNormalForm",
+    "proof": "OrbitSeven.rational_odd_pole_le_six_iff"
+  },
+  {
+    "statement": "OrbitSeven.OddProjectionBound",
+    "proof": "OrbitSeven.oddPart_pole_bound"
+  },
+  {
+    "statement": "OrbitSeven.SeparatorLineHorizontal",
+    "proof": "OrbitSeven.separator_line_horizontal"
   }
 ]

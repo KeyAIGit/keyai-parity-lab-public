@@ -211,3 +211,13 @@ The preceding index covers the 73 historical declarations. The aggregate audit a
 - `KeyaiFormal.SignWeights.endpointWeight`
 - `KeyaiFormal.SignWeights.closedWeight`
 - `KeyaiFormal.SignWeights.incompatibleWeights`
+
+## Pole orders and separation of opposite triples
+
+| Exact statement | Lean proof |
+| --- | --- |
+| Odd rational functions of pole order at most six have the form y(αx+β) | [rational_odd_pole_le_six_iff](KeyaiFormal/OrbitSeven/OddPoleAtInfinity.lean) |
+| Projection to the odd part preserves every upper bound on pole order | [oddPart_pole_bound](KeyaiFormal/OrbitSeven/OddProjection.lean) |
+| A separator of pole order at most six forces a triple of collinear points to lie on a horizontal line | [separator_line_horizontal](KeyaiFormal/OrbitSeven/OddProjection.lean) |
+
+All three types and their hypotheses are in [Statements.lean](KeyaiFormal/OrbitSeven/Statements.lean). The [mathematical note](../proofs/opposite-triples.md) explains why the position of the pole matters.

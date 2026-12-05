@@ -25,3 +25,5 @@ import KeyaiFormal.ProofsWT
 import KeyaiFormal.ProofsZeta
 import KeyaiFormal.ZetaTransfer
 import KeyaiFormal.SignWeights
+import KeyaiFormal.OrbitSeven.Statements
+import KeyaiFormal.OrbitSeven.OddProjection

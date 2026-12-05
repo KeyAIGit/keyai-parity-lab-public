@@ -158,4 +158,12 @@ example : KeyaiFormal.SignWeights.IncompatibleWeightsStatement := @KeyaiFormal.S
 #print axioms KeyaiFormal.SignWeights.closedWeight
 #print axioms KeyaiFormal.SignWeights.incompatibleWeights
 
+example : OrbitSeven.RationalOddNormalForm := @OrbitSeven.rational_odd_pole_le_six_iff
+example : OrbitSeven.OddProjectionBound := @OrbitSeven.oddPart_pole_bound
+example : OrbitSeven.SeparatorLineHorizontal := @OrbitSeven.separator_line_horizontal
+
+#print axioms OrbitSeven.rational_odd_pole_le_six_iff
+#print axioms OrbitSeven.oddPart_pole_bound
+#print axioms OrbitSeven.separator_line_horizontal
+
 end ParityLabAudit

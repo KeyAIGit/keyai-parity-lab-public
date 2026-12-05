@@ -4,6 +4,7 @@ These notes give fresh, AI-assisted expositions of mathematical results studied 
 
 | Topic | Mathematical question |
 | --- | --- |
+| [Separating opposite triples](opposite-triples.md) | How large must a pole at infinity be to prescribe opposite values on two triples? |
 | [Symmetries on an odd cycle](symmetry.md) | What is lost when an observation identifies two points with opposite labels? How many exceptional points remain under a shifted reflection? |
 | [Finite Fourier bounds](fourier.md) | How does a uniform bound against every additive character control the correlation with a general function? |
 | [Character second moments](second-moments.md) | How does summing over two character groups account for the total mass, including the zero fibre? |
