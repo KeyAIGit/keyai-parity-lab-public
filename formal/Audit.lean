@@ -2,14 +2,160 @@ import KeyaiFormal
 
 namespace ParityLabAudit
 
+example : KeyaiFormal.CarrySum := KeyaiFormal.ProofsF1.carrySum
+example : KeyaiFormal.CarrySign := KeyaiFormal.ProofsF1.carrySign
+example : KeyaiFormal.JEven := KeyaiFormal.ProofsF1.jEven
+example : KeyaiFormal.GOdd := KeyaiFormal.ProofsF1.gOdd
+example : KeyaiFormal.GInvariant := KeyaiFormal.ProofsF1.gInvariant
+example : KeyaiFormal.JOrbitProduct := KeyaiFormal.ProofsF1.jOrbitProduct
+example : KeyaiFormal.JBalance := KeyaiFormal.ProofsF2.jBalance
+example : KeyaiFormal.Relabel := KeyaiFormal.ProofsF3F4a.relabel
+example : KeyaiFormal.SigmaHatClosedForm := KeyaiFormal.ProofsF5a.sigmaHatClosedForm
+example : KeyaiFormal.SigmaTail := KeyaiFormal.ProofsF5b.sigmaTail
+example : KeyaiFormal.JConcentration := KeyaiFormal.ProofsC44.jConcentration
+example : KeyaiFormal.NormLemma := KeyaiFormal.ProofsC44d.normLemma
+example : KeyaiFormal.ZeroNotInGammaJ := KeyaiFormal.ProofsC44d.zeroNotInGammaJ
+example : KeyaiFormal.L1lowBound := KeyaiFormal.ProofsC44L.l1lowBound
+example : KeyaiFormal.JConcentrationExplicit := KeyaiFormal.ProofsC44L.jConcentrationExplicit
+example : KeyaiFormal.JBalanceBound := KeyaiFormal.ProofsC44B.jBalanceBound
+example : KeyaiFormal.WeilTransfer := KeyaiFormal.ProofsWT.weilTransfer
+example : KeyaiFormal.WeilTransferLsb := KeyaiFormal.ProofsWT.weilTransferLsb
+example : KeyaiFormal.ParityMismatchZero := KeyaiFormal.ProofsK.parityMismatchZero
+example : KeyaiFormal.EvenFeatureZero := KeyaiFormal.ProofsK.evenFeatureZero
+example : KeyaiFormal.OddFeatureZero := KeyaiFormal.ProofsK.oddFeatureZero
+example : KeyaiFormal.XOnlyZero := KeyaiFormal.ProofsK.xOnlyZero
+example : KeyaiFormal.CharTransfer := KeyaiFormal.ProofsCT.charTransfer
+example : KeyaiFormal.L1JBound := KeyaiFormal.ProofsCT.l1JBound
+example : KeyaiFormal.L1GBound := KeyaiFormal.ProofsCT.l1GBound
+example : KeyaiFormal.WeilTransferLsbJ := KeyaiFormal.ProofsCT.weilTransferLsbJ
+example : KeyaiFormal.WeilTransferLsbG := KeyaiFormal.ProofsCT.weilTransferLsbG
+example : KeyaiFormal.SlopeCocycle := KeyaiFormal.ProofsZeta.slopeCocycleLaw
+example : KeyaiFormal.ZetaCoboundary := KeyaiFormal.ProofsZeta.zetaCoboundary
+example : KeyaiFormal.ZetaLsbTransfer := KeyaiFormal.ProofsZeta.zetaLsbTransfer
+example : KeyaiFormal.HeavyCore := KeyaiFormal.ProofsC44H.heavyCore
+example : KeyaiFormal.GammaJCard := KeyaiFormal.ProofsC44R.gammaJCard
+example : KeyaiFormal.HeavySetSmall := KeyaiFormal.ProofsC44R.heavySetSmall
+example : KeyaiFormal.RelabelDefect := KeyaiFormal.ProofsC37.relabelDefect
+example : KeyaiFormal.SqrtBranch := KeyaiFormal.ProofsC37.sqrtBranch
+example : KeyaiFormal.WindowShape := KeyaiFormal.ProofsW.windowShape
+example : KeyaiFormal.WindowLaw := KeyaiFormal.ProofsW.windowLaw
+example : KeyaiFormal.WindowRefined := KeyaiFormal.ProofsW.windowRefined
+example : KeyaiFormal.WindowX := KeyaiFormal.ProofsW.windowX
+example : KeyaiFormal.MajorityVote := KeyaiFormal.ProofsPB1.majorityVote
+example : KeyaiFormal.GSawtooth := KeyaiFormal.ProofsC44G1.gSawtooth
+example : KeyaiFormal.L1G0Sharp := KeyaiFormal.ProofsC44G1.l1G0Sharp
+example : KeyaiFormal.GammaGCard := KeyaiFormal.ProofsC44G1.gammaGCard
+example : KeyaiFormal.ZeroNotInGammaG := KeyaiFormal.ProofsC44G1.zeroNotInGammaG
+example : KeyaiFormal.LambdaGBound := KeyaiFormal.ProofsC44G1.lambdaGBound
+example : KeyaiFormal.GApprox := KeyaiFormal.ProofsC44G1.gApprox
+example : KeyaiFormal.GApproxSharp := KeyaiFormal.ProofsC44G2.gApproxSharp
+example : KeyaiFormal.GConcentration := KeyaiFormal.ProofsC44G1.gConcentration
+example : KeyaiFormal.GTailLower := KeyaiFormal.ProofsC44G2.gTailLower
+example : KeyaiFormal.Dilation := KeyaiFormal.ProofsD531.dilation
+example : KeyaiFormal.HeavySetCard := KeyaiFormal.ProofsD531.heavySetCard
+example : KeyaiFormal.WViewGroup := KeyaiFormal.ProofsMu6.wViewGroup
+example : KeyaiFormal.WBadSetCard := KeyaiFormal.ProofsMu6.wBadSetCard
+example : KeyaiFormal.WGenericConstant := KeyaiFormal.ProofsMu6.wGenericConstant
+example : KeyaiFormal.WGenericAgreement := KeyaiFormal.ProofsMu6.wGenericAgreement
+example : KeyaiFormal.Mu6Card := KeyaiFormal.ProofsMu6.mu6Card
+example : KeyaiFormal.Mu6Eq := KeyaiFormal.ProofsMu6.mu6Eq
+example : KeyaiFormal.Mu6PredicateProb := KeyaiFormal.ProofsMu6.mu6PredicateProb
+example : KeyaiFormal.Mu6DlogProb := KeyaiFormal.ProofsMu6.mu6DlogProb
+example : KeyaiFormal.Mu6DlogSqrt := KeyaiFormal.ProofsMu6.mu6DlogSqrt
+example : KeyaiFormal.SubstSum := KeyaiFormal.ProofsEisDilate.substSum
+example : KeyaiFormal.EisActRed := KeyaiFormal.ProofsEisDilate.eisActRed
+example : KeyaiFormal.EisActBij := KeyaiFormal.ProofsEisDilate.eisActBij
+example : KeyaiFormal.TwoDilateSubst := KeyaiFormal.ProofsEisDilate.twoDilateSubst
+example : KeyaiFormal.EisNormIdeal := KeyaiFormal.ProofsEisDilate.eisNormIdeal
+example : KeyaiFormal.EisFracInj := KeyaiFormal.ProofsEisDilate.eisFracInj
 example : KeyaiFormal.InvariantCharSpan := KeyaiFormal.ProofsOrbitInv.invariantCharSpan
 example : KeyaiFormal.MulCharTrivialIff := KeyaiFormal.ProofsOrbitInv.mulCharTrivialIff
 example : KeyaiFormal.InvariantConstOfFull := KeyaiFormal.ProofsOrbitInv.invariantConstOfFull
 example : KeyaiFormal.InvariantFibreCard := KeyaiFormal.ProofsOrbitInv.invariantFibreCard
+example : KeyaiFormal.BinWeightTop := KeyaiFormal.ProofsCPC.binWeightTop
+example : KeyaiFormal.CyclicQuadInverseTop := KeyaiFormal.ProofsCPC.cyclicQuadInverseTop
+example : KeyaiFormal.SliceInverseWeight := KeyaiFormal.ProofsCPC.sliceInverseWeight
 
+#print axioms KeyaiFormal.ProofsF1.carrySum
+#print axioms KeyaiFormal.ProofsF1.carrySign
+#print axioms KeyaiFormal.ProofsF1.jEven
+#print axioms KeyaiFormal.ProofsF1.gOdd
+#print axioms KeyaiFormal.ProofsF1.gInvariant
+#print axioms KeyaiFormal.ProofsF1.jOrbitProduct
+#print axioms KeyaiFormal.ProofsF2.jBalance
+#print axioms KeyaiFormal.ProofsF3F4a.relabel
+#print axioms KeyaiFormal.ProofsF5a.sigmaHatClosedForm
+#print axioms KeyaiFormal.ProofsF5b.sigmaTail
+#print axioms KeyaiFormal.ProofsC44.jConcentration
+#print axioms KeyaiFormal.ProofsC44d.normLemma
+#print axioms KeyaiFormal.ProofsC44d.zeroNotInGammaJ
+#print axioms KeyaiFormal.ProofsC44L.l1lowBound
+#print axioms KeyaiFormal.ProofsC44L.jConcentrationExplicit
+#print axioms KeyaiFormal.ProofsC44B.jBalanceBound
+#print axioms KeyaiFormal.ProofsWT.weilTransfer
+#print axioms KeyaiFormal.ProofsWT.weilTransferLsb
+#print axioms KeyaiFormal.ProofsK.parityMismatchZero
+#print axioms KeyaiFormal.ProofsK.evenFeatureZero
+#print axioms KeyaiFormal.ProofsK.oddFeatureZero
+#print axioms KeyaiFormal.ProofsK.xOnlyZero
+#print axioms KeyaiFormal.ProofsCT.charTransfer
+#print axioms KeyaiFormal.ProofsCT.l1JBound
+#print axioms KeyaiFormal.ProofsCT.l1GBound
+#print axioms KeyaiFormal.ProofsCT.weilTransferLsbJ
+#print axioms KeyaiFormal.ProofsCT.weilTransferLsbG
+#print axioms KeyaiFormal.ProofsZeta.slopeCocycleLaw
+#print axioms KeyaiFormal.ProofsZeta.zetaCoboundary
+#print axioms KeyaiFormal.ProofsZeta.zetaLsbTransfer
+#print axioms KeyaiFormal.ProofsC44H.heavyCore
+#print axioms KeyaiFormal.ProofsC44R.gammaJCard
+#print axioms KeyaiFormal.ProofsC44R.heavySetSmall
+#print axioms KeyaiFormal.ProofsC37.relabelDefect
+#print axioms KeyaiFormal.ProofsC37.sqrtBranch
+#print axioms KeyaiFormal.ProofsW.windowShape
+#print axioms KeyaiFormal.ProofsW.windowLaw
+#print axioms KeyaiFormal.ProofsW.windowRefined
+#print axioms KeyaiFormal.ProofsW.windowX
+#print axioms KeyaiFormal.ProofsPB1.majorityVote
+#print axioms KeyaiFormal.ProofsC44G1.gSawtooth
+#print axioms KeyaiFormal.ProofsC44G1.l1G0Sharp
+#print axioms KeyaiFormal.ProofsC44G1.gammaGCard
+#print axioms KeyaiFormal.ProofsC44G1.zeroNotInGammaG
+#print axioms KeyaiFormal.ProofsC44G1.lambdaGBound
+#print axioms KeyaiFormal.ProofsC44G1.gApprox
+#print axioms KeyaiFormal.ProofsC44G2.gApproxSharp
+#print axioms KeyaiFormal.ProofsC44G1.gConcentration
+#print axioms KeyaiFormal.ProofsC44G2.gTailLower
+#print axioms KeyaiFormal.ProofsD531.dilation
+#print axioms KeyaiFormal.ProofsD531.heavySetCard
+#print axioms KeyaiFormal.ProofsMu6.wViewGroup
+#print axioms KeyaiFormal.ProofsMu6.wBadSetCard
+#print axioms KeyaiFormal.ProofsMu6.wGenericConstant
+#print axioms KeyaiFormal.ProofsMu6.wGenericAgreement
+#print axioms KeyaiFormal.ProofsMu6.mu6Card
+#print axioms KeyaiFormal.ProofsMu6.mu6Eq
+#print axioms KeyaiFormal.ProofsMu6.mu6PredicateProb
+#print axioms KeyaiFormal.ProofsMu6.mu6DlogProb
+#print axioms KeyaiFormal.ProofsMu6.mu6DlogSqrt
+#print axioms KeyaiFormal.ProofsEisDilate.substSum
+#print axioms KeyaiFormal.ProofsEisDilate.eisActRed
+#print axioms KeyaiFormal.ProofsEisDilate.eisActBij
+#print axioms KeyaiFormal.ProofsEisDilate.twoDilateSubst
+#print axioms KeyaiFormal.ProofsEisDilate.eisNormIdeal
+#print axioms KeyaiFormal.ProofsEisDilate.eisFracInj
 #print axioms KeyaiFormal.ProofsOrbitInv.invariantCharSpan
 #print axioms KeyaiFormal.ProofsOrbitInv.mulCharTrivialIff
 #print axioms KeyaiFormal.ProofsOrbitInv.invariantConstOfFull
 #print axioms KeyaiFormal.ProofsOrbitInv.invariantFibreCard
+#print axioms KeyaiFormal.ProofsCPC.binWeightTop
+#print axioms KeyaiFormal.ProofsCPC.cyclicQuadInverseTop
+#print axioms KeyaiFormal.ProofsCPC.sliceInverseWeight
+
+example : KeyaiFormal.SignWeights.EndpointWeightStatement := @KeyaiFormal.SignWeights.endpointWeight
+example : KeyaiFormal.SignWeights.ClosedWeightStatement := @KeyaiFormal.SignWeights.closedWeight
+example : KeyaiFormal.SignWeights.IncompatibleWeightsStatement := @KeyaiFormal.SignWeights.incompatibleWeights
+
+#print axioms KeyaiFormal.SignWeights.endpointWeight
+#print axioms KeyaiFormal.SignWeights.closedWeight
+#print axioms KeyaiFormal.SignWeights.incompatibleWeights
 
 end ParityLabAudit

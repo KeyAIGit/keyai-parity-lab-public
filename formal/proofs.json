@@ -1,0 +1,306 @@
+[
+  {
+    "statement": "KeyaiFormal.CarrySum",
+    "proof": "KeyaiFormal.ProofsF1.carrySum"
+  },
+  {
+    "statement": "KeyaiFormal.CarrySign",
+    "proof": "KeyaiFormal.ProofsF1.carrySign"
+  },
+  {
+    "statement": "KeyaiFormal.JEven",
+    "proof": "KeyaiFormal.ProofsF1.jEven"
+  },
+  {
+    "statement": "KeyaiFormal.GOdd",
+    "proof": "KeyaiFormal.ProofsF1.gOdd"
+  },
+  {
+    "statement": "KeyaiFormal.GInvariant",
+    "proof": "KeyaiFormal.ProofsF1.gInvariant"
+  },
+  {
+    "statement": "KeyaiFormal.JOrbitProduct",
+    "proof": "KeyaiFormal.ProofsF1.jOrbitProduct"
+  },
+  {
+    "statement": "KeyaiFormal.JBalance",
+    "proof": "KeyaiFormal.ProofsF2.jBalance"
+  },
+  {
+    "statement": "KeyaiFormal.Relabel",
+    "proof": "KeyaiFormal.ProofsF3F4a.relabel"
+  },
+  {
+    "statement": "KeyaiFormal.SigmaHatClosedForm",
+    "proof": "KeyaiFormal.ProofsF5a.sigmaHatClosedForm"
+  },
+  {
+    "statement": "KeyaiFormal.SigmaTail",
+    "proof": "KeyaiFormal.ProofsF5b.sigmaTail"
+  },
+  {
+    "statement": "KeyaiFormal.JConcentration",
+    "proof": "KeyaiFormal.ProofsC44.jConcentration"
+  },
+  {
+    "statement": "KeyaiFormal.NormLemma",
+    "proof": "KeyaiFormal.ProofsC44d.normLemma"
+  },
+  {
+    "statement": "KeyaiFormal.ZeroNotInGammaJ",
+    "proof": "KeyaiFormal.ProofsC44d.zeroNotInGammaJ"
+  },
+  {
+    "statement": "KeyaiFormal.L1lowBound",
+    "proof": "KeyaiFormal.ProofsC44L.l1lowBound"
+  },
+  {
+    "statement": "KeyaiFormal.JConcentrationExplicit",
+    "proof": "KeyaiFormal.ProofsC44L.jConcentrationExplicit"
+  },
+  {
+    "statement": "KeyaiFormal.JBalanceBound",
+    "proof": "KeyaiFormal.ProofsC44B.jBalanceBound"
+  },
+  {
+    "statement": "KeyaiFormal.WeilTransfer",
+    "proof": "KeyaiFormal.ProofsWT.weilTransfer"
+  },
+  {
+    "statement": "KeyaiFormal.WeilTransferLsb",
+    "proof": "KeyaiFormal.ProofsWT.weilTransferLsb"
+  },
+  {
+    "statement": "KeyaiFormal.ParityMismatchZero",
+    "proof": "KeyaiFormal.ProofsK.parityMismatchZero"
+  },
+  {
+    "statement": "KeyaiFormal.EvenFeatureZero",
+    "proof": "KeyaiFormal.ProofsK.evenFeatureZero"
+  },
+  {
+    "statement": "KeyaiFormal.OddFeatureZero",
+    "proof": "KeyaiFormal.ProofsK.oddFeatureZero"
+  },
+  {
+    "statement": "KeyaiFormal.XOnlyZero",
+    "proof": "KeyaiFormal.ProofsK.xOnlyZero"
+  },
+  {
+    "statement": "KeyaiFormal.CharTransfer",
+    "proof": "KeyaiFormal.ProofsCT.charTransfer"
+  },
+  {
+    "statement": "KeyaiFormal.L1JBound",
+    "proof": "KeyaiFormal.ProofsCT.l1JBound"
+  },
+  {
+    "statement": "KeyaiFormal.L1GBound",
+    "proof": "KeyaiFormal.ProofsCT.l1GBound"
+  },
+  {
+    "statement": "KeyaiFormal.WeilTransferLsbJ",
+    "proof": "KeyaiFormal.ProofsCT.weilTransferLsbJ"
+  },
+  {
+    "statement": "KeyaiFormal.WeilTransferLsbG",
+    "proof": "KeyaiFormal.ProofsCT.weilTransferLsbG"
+  },
+  {
+    "statement": "KeyaiFormal.SlopeCocycle",
+    "proof": "KeyaiFormal.ProofsZeta.slopeCocycleLaw"
+  },
+  {
+    "statement": "KeyaiFormal.ZetaCoboundary",
+    "proof": "KeyaiFormal.ProofsZeta.zetaCoboundary"
+  },
+  {
+    "statement": "KeyaiFormal.ZetaLsbTransfer",
+    "proof": "KeyaiFormal.ProofsZeta.zetaLsbTransfer"
+  },
+  {
+    "statement": "KeyaiFormal.HeavyCore",
+    "proof": "KeyaiFormal.ProofsC44H.heavyCore"
+  },
+  {
+    "statement": "KeyaiFormal.GammaJCard",
+    "proof": "KeyaiFormal.ProofsC44R.gammaJCard"
+  },
+  {
+    "statement": "KeyaiFormal.HeavySetSmall",
+    "proof": "KeyaiFormal.ProofsC44R.heavySetSmall"
+  },
+  {
+    "statement": "KeyaiFormal.RelabelDefect",
+    "proof": "KeyaiFormal.ProofsC37.relabelDefect"
+  },
+  {
+    "statement": "KeyaiFormal.SqrtBranch",
+    "proof": "KeyaiFormal.ProofsC37.sqrtBranch"
+  },
+  {
+    "statement": "KeyaiFormal.WindowShape",
+    "proof": "KeyaiFormal.ProofsW.windowShape"
+  },
+  {
+    "statement": "KeyaiFormal.WindowLaw",
+    "proof": "KeyaiFormal.ProofsW.windowLaw"
+  },
+  {
+    "statement": "KeyaiFormal.WindowRefined",
+    "proof": "KeyaiFormal.ProofsW.windowRefined"
+  },
+  {
+    "statement": "KeyaiFormal.WindowX",
+    "proof": "KeyaiFormal.ProofsW.windowX"
+  },
+  {
+    "statement": "KeyaiFormal.MajorityVote",
+    "proof": "KeyaiFormal.ProofsPB1.majorityVote"
+  },
+  {
+    "statement": "KeyaiFormal.GSawtooth",
+    "proof": "KeyaiFormal.ProofsC44G1.gSawtooth"
+  },
+  {
+    "statement": "KeyaiFormal.L1G0Sharp",
+    "proof": "KeyaiFormal.ProofsC44G1.l1G0Sharp"
+  },
+  {
+    "statement": "KeyaiFormal.GammaGCard",
+    "proof": "KeyaiFormal.ProofsC44G1.gammaGCard"
+  },
+  {
+    "statement": "KeyaiFormal.ZeroNotInGammaG",
+    "proof": "KeyaiFormal.ProofsC44G1.zeroNotInGammaG"
+  },
+  {
+    "statement": "KeyaiFormal.LambdaGBound",
+    "proof": "KeyaiFormal.ProofsC44G1.lambdaGBound"
+  },
+  {
+    "statement": "KeyaiFormal.GApprox",
+    "proof": "KeyaiFormal.ProofsC44G1.gApprox"
+  },
+  {
+    "statement": "KeyaiFormal.GApproxSharp",
+    "proof": "KeyaiFormal.ProofsC44G2.gApproxSharp"
+  },
+  {
+    "statement": "KeyaiFormal.GConcentration",
+    "proof": "KeyaiFormal.ProofsC44G1.gConcentration"
+  },
+  {
+    "statement": "KeyaiFormal.GTailLower",
+    "proof": "KeyaiFormal.ProofsC44G2.gTailLower"
+  },
+  {
+    "statement": "KeyaiFormal.Dilation",
+    "proof": "KeyaiFormal.ProofsD531.dilation"
+  },
+  {
+    "statement": "KeyaiFormal.HeavySetCard",
+    "proof": "KeyaiFormal.ProofsD531.heavySetCard"
+  },
+  {
+    "statement": "KeyaiFormal.WViewGroup",
+    "proof": "KeyaiFormal.ProofsMu6.wViewGroup"
+  },
+  {
+    "statement": "KeyaiFormal.WBadSetCard",
+    "proof": "KeyaiFormal.ProofsMu6.wBadSetCard"
+  },
+  {
+    "statement": "KeyaiFormal.WGenericConstant",
+    "proof": "KeyaiFormal.ProofsMu6.wGenericConstant"
+  },
+  {
+    "statement": "KeyaiFormal.WGenericAgreement",
+    "proof": "KeyaiFormal.ProofsMu6.wGenericAgreement"
+  },
+  {
+    "statement": "KeyaiFormal.Mu6Card",
+    "proof": "KeyaiFormal.ProofsMu6.mu6Card"
+  },
+  {
+    "statement": "KeyaiFormal.Mu6Eq",
+    "proof": "KeyaiFormal.ProofsMu6.mu6Eq"
+  },
+  {
+    "statement": "KeyaiFormal.Mu6PredicateProb",
+    "proof": "KeyaiFormal.ProofsMu6.mu6PredicateProb"
+  },
+  {
+    "statement": "KeyaiFormal.Mu6DlogProb",
+    "proof": "KeyaiFormal.ProofsMu6.mu6DlogProb"
+  },
+  {
+    "statement": "KeyaiFormal.Mu6DlogSqrt",
+    "proof": "KeyaiFormal.ProofsMu6.mu6DlogSqrt"
+  },
+  {
+    "statement": "KeyaiFormal.SubstSum",
+    "proof": "KeyaiFormal.ProofsEisDilate.substSum"
+  },
+  {
+    "statement": "KeyaiFormal.EisActRed",
+    "proof": "KeyaiFormal.ProofsEisDilate.eisActRed"
+  },
+  {
+    "statement": "KeyaiFormal.EisActBij",
+    "proof": "KeyaiFormal.ProofsEisDilate.eisActBij"
+  },
+  {
+    "statement": "KeyaiFormal.TwoDilateSubst",
+    "proof": "KeyaiFormal.ProofsEisDilate.twoDilateSubst"
+  },
+  {
+    "statement": "KeyaiFormal.EisNormIdeal",
+    "proof": "KeyaiFormal.ProofsEisDilate.eisNormIdeal"
+  },
+  {
+    "statement": "KeyaiFormal.EisFracInj",
+    "proof": "KeyaiFormal.ProofsEisDilate.eisFracInj"
+  },
+  {
+    "statement": "KeyaiFormal.InvariantCharSpan",
+    "proof": "KeyaiFormal.ProofsOrbitInv.invariantCharSpan"
+  },
+  {
+    "statement": "KeyaiFormal.MulCharTrivialIff",
+    "proof": "KeyaiFormal.ProofsOrbitInv.mulCharTrivialIff"
+  },
+  {
+    "statement": "KeyaiFormal.InvariantConstOfFull",
+    "proof": "KeyaiFormal.ProofsOrbitInv.invariantConstOfFull"
+  },
+  {
+    "statement": "KeyaiFormal.InvariantFibreCard",
+    "proof": "KeyaiFormal.ProofsOrbitInv.invariantFibreCard"
+  },
+  {
+    "statement": "KeyaiFormal.BinWeightTop",
+    "proof": "KeyaiFormal.ProofsCPC.binWeightTop"
+  },
+  {
+    "statement": "KeyaiFormal.CyclicQuadInverseTop",
+    "proof": "KeyaiFormal.ProofsCPC.cyclicQuadInverseTop"
+  },
+  {
+    "statement": "KeyaiFormal.SliceInverseWeight",
+    "proof": "KeyaiFormal.ProofsCPC.sliceInverseWeight"
+  },
+  {
+    "statement": "KeyaiFormal.SignWeights.EndpointWeightStatement",
+    "proof": "KeyaiFormal.SignWeights.endpointWeight"
+  },
+  {
+    "statement": "KeyaiFormal.SignWeights.ClosedWeightStatement",
+    "proof": "KeyaiFormal.SignWeights.closedWeight"
+  },
+  {
+    "statement": "KeyaiFormal.SignWeights.IncompatibleWeightsStatement",
+    "proof": "KeyaiFormal.SignWeights.incompatibleWeights"
+  }
+]
