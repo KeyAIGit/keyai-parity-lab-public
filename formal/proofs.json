@@ -302,5 +302,301 @@
   {
     "statement": "KeyaiFormal.SignWeights.IncompatibleWeightsStatement",
     "proof": "KeyaiFormal.SignWeights.incompatibleWeights"
+  },
+  {
+    "statement": "OrbitSeven.RationalOddNormalForm",
+    "proof": "OrbitSeven.rational_odd_pole_le_six_iff"
+  },
+  {
+    "statement": "OrbitSeven.OddProjectionBound",
+    "proof": "OrbitSeven.oddPart_pole_bound"
+  },
+  {
+    "statement": "OrbitSeven.SeparatorLineHorizontal",
+    "proof": "OrbitSeven.separator_line_horizontal"
+  },
+  {
+    "statement": "OrbitSeven.ExactSeven",
+    "proof": "OrbitSeven.separator_exact_seven"
+  },
+  {
+    "statement": "OrbitSeven.MarkedMinimum",
+    "proof": "OrbitSeven.order_seven_minimum"
+  },
+  {
+    "statement": "OrbitSeven.NonzeroJMinimum",
+    "proof": "OrbitSeven.nonzero_j_exact_seven"
+  },
+  {
+    "statement": "OrbitSeven.GeometricPoleCounts",
+    "proof": "OrbitSeven.geometric_counts"
+  },
+  {
+    "statement": "OrbitSeven.MarkingIndependent",
+    "proof": "OrbitSeven.orbitSeparator_generator_iff"
+  },
+  {
+    "statement": "OrbitSeven.MarkingBaseChange",
+    "proof": "OrbitSeven.orbitSeparator_baseChange_iff"
+  },
+  {
+    "statement": "OrbitSeven.OrderedMinimum",
+    "proof": "OrbitSeven.ordered_minimum_seven"
+  },
+  {
+    "statement": "OrbitSeven.RationalLineCount",
+    "proof": "OrbitSeven.ncard_rational_exceptional"
+  },
+  {
+    "statement": "OrbitSeven.PairedMinimum",
+    "proof": "OrbitSeven.paired_interpolation_exact"
+  },
+  {
+    "statement": "OrbitSeven.NormPoleFiltration",
+    "proof": "OrbitSeven.pole_iff_norm_degree"
+  },
+  {
+    "statement": "OrbitSeven.FreeMinimum",
+    "proof": "OrbitSeven.FreePole.free_separator_iff"
+  },
+  {
+    "statement": "OrbitSeven.PrimeCosetMinimum",
+    "proof": "OrbitSeven.prime_coset_minimum"
+  },
+  {
+    "statement": "OrbitSeven.CubicFibreObstruction",
+    "proof": "OrbitSeven.fibre_card_le_rank"
+  },
+  {
+    "statement": "OrbitSeven.BalancedMinimum",
+    "proof": "OrbitSeven.BalancedFibres.zero_sum_minimum"
+  },
+  {
+    "statement": "OrbitSeven.CosetPoleLength",
+    "proof": "OrbitSeven.prime_coset_pole_length"
+  },
+  {
+    "statement": "OrbitSeven.TwoSidedMinimum",
+    "proof": "OrbitSeven.two_sided_interpolation_exact"
+  },
+  {
+    "statement": "OrbitSeven.EqualGroupSumMinimum",
+    "proof": "OrbitSeven.PrescribedDivisors.equal_sum_minimum"
+  },
+  {
+    "statement": "OrbitSeven.AtMostOneExtra",
+    "proof": "OrbitSeven.PrescribedDivisors.one_extra_suffices"
+  },
+  {
+    "statement": "OrbitSeven.SimultaneouslySharp",
+    "proof": "OrbitSeven.PrescribedDivisors.equal_sum_sharp_witness"
+  },
+  {
+    "statement": "OrbitSeven.PolarDichotomy",
+    "proof": "OrbitSeven.PrescribedDivisors.polar_length_minimum"
+  },
+  {
+    "statement": "OrbitSeven.CuspFibreExample",
+    "proof": "OrbitSeven.SingularCounterexample.cusp_singletons"
+  },
+  {
+    "statement": "OrbitSeven.FinitePolarDichotomy",
+    "proof": "OrbitSeven.PrescribedDivisors.polar_length_minimum_of_card"
+  },
+  {
+    "statement": "OrbitSeven.JetLengthAtMarkedPoints",
+    "proof": "OrbitSeven.PointJets.weighted_point_length"
+  },
+  {
+    "statement": "OrbitSeven.NormalFieldMinimum",
+    "proof": "OrbitSeven.PrescribedDivisors.normal_field_degree_minimum"
+  },
+  {
+    "statement": "OrbitSeven.WeightedProjectiveDivisor",
+    "proof": "OrbitSeven.PointJets.weighted_projective_iff"
+  },
+  {
+    "statement": "OrbitSeven.SmoothFieldMinimum",
+    "proof": "OrbitSeven.PrescribedDivisors.smooth_field_degree_minimum"
+  },
+  {
+    "statement": "OrbitSeven.ArbitraryGroupPoleMinimum",
+    "proof": "OrbitSeven.PrescribedDivisors.unrestricted_polar_length"
+  },
+  {
+    "statement": "OrbitSeven.ArbitraryGroupFieldMinimum",
+    "proof": "OrbitSeven.PrescribedDivisors.unrestricted_field_degree"
+  },
+  {
+    "statement": "OrbitSeven.ArbitraryGroupJointWitness",
+    "proof": "OrbitSeven.PrescribedDivisors.simultaneous_minimum"
+  },
+  {
+    "statement": "OrbitSeven.RationalTripleSeparator",
+    "proof": "OrbitSeven.rational_triple_separator_checked"
+  },
+  {
+    "statement": "OrbitSeven.SplitPolarDegree",
+    "proof": "OrbitSeven.PrescribedDivisors.rank_eq_max_of_split_poles"
+  },
+  {
+    "statement": "OrbitSeven.ExactSignPolarBound",
+    "proof": "OrbitSeven.InfinityFibre.canonical_exact_lower"
+  },
+  {
+    "statement": "OrbitSeven.EvenExactSignFieldBound",
+    "proof": "OrbitSeven.InfinityFibre.canonical_even_rank_lower"
+  },
+  {
+    "statement": "OrbitSeven.SignAgreementBound",
+    "proof": "OrbitSeven.CanonicalAgreement.full_le_twice_degree"
+  },
+  {
+    "statement": "OrbitSeven.StandardSignDepthBound",
+    "proof": "OrbitSeven.StandardOrder.exact_sign_depth"
+  },
+  {
+    "statement": "OrbitSeven.ExactBitFieldBound",
+    "proof": "OrbitSeven.InfinityFibre.bit_rank_lower"
+  },
+  {
+    "statement": "OrbitSeven.StandardBitDepthBound",
+    "proof": "OrbitSeven.StandardOrder.exact_bit_depth"
+  },
+  {
+    "statement": "OrbitSeven.RawBitAgreementBound",
+    "proof": "OrbitSeven.CanonicalAgreement.full_bits_le_of_depth"
+  },
+  {
+    "statement": "OrbitSeven.StandardBitMajorityDepthBound",
+    "proof": "OrbitSeven.StandardOrder.raw_bit_majority_depth"
+  },
+  {
+    "statement": "OrbitSeven.EqualityFlagAgreementBound",
+    "proof": "OrbitSeven.FibreObservation.canonical_equality_flags_bound"
+  },
+  {
+    "statement": "OrbitSeven.AdaptiveEqualityAgreementBound",
+    "proof": "OrbitSeven.FibreObservation.canonical_adaptive_equality_bound"
+  },
+  {
+    "statement": "OrbitSeven.LargeSetOrdinateBound",
+    "proof": "OrbitSeven.PairObservation.canonical_ordinate_membership_bound"
+  },
+  {
+    "statement": "OrbitSeven.LargeSetCellBound",
+    "proof": "OrbitSeven.PartitionDiscrepancy.smaller_class_bound"
+  },
+  {
+    "statement": "OrbitSeven.LargeSetEndpointSharpness",
+    "proof": "OrbitSeven.OrdinateReflection.Seven.three_endpoint_pairs"
+  },
+  {
+    "statement": "OrbitSeven.LargeSetToyExample",
+    "proof": "OrbitSeven.LargeSetScopeExample.best_agreements"
+  },
+  {
+    "statement": "OrbitSeven.LargeSetIntervalParameterBounds",
+    "proof": "OrbitSeven.IntervalParameters.standard_bounds"
+  },
+  {
+    "statement": "OrbitSeven.FieldIntervalMass",
+    "proof": "OrbitSeven.IntervalFourier.ft_nonzero_mass_le"
+  },
+  {
+    "statement": "OrbitSeven.OrdinateIntervalTransfer",
+    "proof": "OrbitSeven.IntervalDiscrepancy.single_interval"
+  },
+  {
+    "statement": "OrbitSeven.CoordinateRectangleTransfer",
+    "proof": "OrbitSeven.IntervalDiscrepancy.rectangle"
+  },
+  {
+    "statement": "OrbitSeven.StableCubicOrdinateScalar",
+    "proof": "OrbitSeven.CubicOrdinate.scalar_of_stable"
+  },
+  {
+    "statement": "OrbitSeven.CubicOrdinateProbability",
+    "proof": "OrbitSeven.CubicOrbitAgreement.ordinate_probability_le"
+  },
+  {
+    "statement": "OrbitSeven.StandardCubicOrdinateProbability",
+    "proof": "OrbitSeven.CubicOrbitAgreement.standard_ordinate_probability_lt"
+  },
+  {
+    "statement": "OrbitSeven.TernaryScoreEnvelope",
+    "proof": "OrbitSeven.TernaryClassDiscrepancy.ternary_envelope"
+  },
+  {
+    "statement": "OrbitSeven.SignedObservation.SignedMomentTransfer",
+    "proof": "OrbitSeven.SignedObservation.signed_moment"
+  },
+  {
+    "statement": "OrbitSeven.SignedObservation.SquareClassParameters",
+    "proof": "OrbitSeven.SignedObservation.square_class_parameters"
+  },
+  {
+    "statement": "OrbitSeven.CyclicSubsetMassBound",
+    "proof": "OrbitSeven.CyclicClassFourier.class_mass"
+  },
+  {
+    "statement": "OrbitSeven.CyclicSubsetTransferBound",
+    "proof": "OrbitSeven.CyclicClassFourier.class_transfer"
+  },
+  {
+    "statement": "OrbitSeven.LiteralStandardOrdinateProbability",
+    "proof": "OrbitSeven.StandardCubicModel.literal_ordinate_probability_lt"
+  },
+  {
+    "statement": "OrbitSeven.SignedObservation.IndicatorScoreTransfer",
+    "proof": "OrbitSeven.SignedObservation.indicator_score_transfer"
+  },
+  {
+    "statement": "OrbitSeven.OrderOnlyOrdinateProbability",
+    "proof": "OrbitSeven.StandardCubicModel.ordinate_probability_of_order"
+  },
+  {
+    "statement": "OrbitSeven.DigitFourier.OrdinateDigitAgreement",
+    "proof": "OrbitSeven.DigitFourier.ordinate_digit_agreement"
+  },
+  {
+    "statement": "OrbitSeven.BivariateFourierDiscrepancy",
+    "proof": "OrbitSeven.BivariateTransfer.discrepancy"
+  },
+  {
+    "statement": "OrbitSeven.PairedDigits.PairedDigitAgreement",
+    "proof": "OrbitSeven.PairedDigits.paired_digit_agreement"
+  },
+  {
+    "statement": "OrbitSeven.CellScore.CanonicalCellScore",
+    "proof": "OrbitSeven.CellScore.canonical_cell_score"
+  },
+  {
+    "statement": "OrbitSeven.SingleWindow.SingleWindowAgreement",
+    "proof": "OrbitSeven.SingleWindow.single_window_agreement"
+  },
+  {
+    "statement": "OrbitSeven.StandardPairWindow32Agreement",
+    "proof": "OrbitSeven.WindowPairAgreement.window_pair32"
+  },
+  {
+    "statement": "OrbitSeven.BivariateBoolean.BivariateBooleanMass",
+    "proof": "OrbitSeven.BivariateBoolean.bivariate_boolean_mass"
+  },
+  {
+    "statement": "OrbitSeven.BucketPairTransfer.BucketPairAgreement",
+    "proof": "OrbitSeven.BucketPairTransfer.bucket_pair_agreement"
+  },
+  {
+    "statement": "OrbitSeven.SingleWindowSpectrum.SharpSingleWindowAgreement",
+    "proof": "OrbitSeven.SingleWindowSpectrum.sharp_single_window"
+  },
+  {
+    "statement": "OrbitSeven.SpectralWindow32Agreement",
+    "proof": "OrbitSeven.WindowWordAgreement.window32_lt"
+  },
+  {
+    "statement": "OrbitSeven.SpectralLow64Agreement",
+    "proof": "OrbitSeven.WindowWordAgreement.low64_lt"
   }
 ]

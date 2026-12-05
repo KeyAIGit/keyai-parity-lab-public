@@ -6,6 +6,16 @@ The Fourier transfer bounds assume explicit cancellation estimates. The abstract
 
 The source derives from the ParityLab formal tree. The edition preserves declaration names and proof terms for the included results. It omits experimental interfaces and internal workflow commentary. Parts of the symmetry, character-transfer, slope-cocycle, window and majority-vote developments incorporate earlier project working proofs. The accepted propositions document mathematical correctness within Lean; claims of independent novelty or real-world cryptographic efficacy require separate evidence.
 
+## Canonical scalar parity on an odd-order subgroup
+
+The exact bit at the identity is imposed through its local-ring residue. The results give lower bounds for rational field degree, expression depth and the number of successes, including a separate result for decisions based on rational equality tests. The numerical specialization assumes the public generator order given in SEC 2. [Types](KeyaiFormal/OrbitSeven/CanonicalParityStatements.lean) · [Bit values](KeyaiFormal/OrbitSeven/CanonicalBitEncoding.lean) · [Full distribution](KeyaiFormal/OrbitSeven/StandardAgreementThreshold.lean) · [Russian explanation](../proofs/canonical-scalar-parity.md)
+
+## Coordinate observations and agreement
+
+The literal short-curve theorem gives a strict upper bound on agreement for every Boolean function of the ordinate. Both denominators and all domain parameter hypotheses are explicit. The interval, rectangle and multiplicative-class Fourier theorems have explicit mixed-moment hypotheses. The written note supplies those hypotheses from published curve theorems. [Standard curve](KeyaiFormal/OrbitSeven/OrderOnlyOrdinateStatement.lean) · [Cubic symmetry](KeyaiFormal/OrbitSeven/CubicOrdinateStatements.lean) · [Reflection and partitions](KeyaiFormal/OrbitSeven/LargeSetStatements.lean) · [Intervals](KeyaiFormal/OrbitSeven/IntervalDiscrepancyStatements.lean) · [Coset classes](KeyaiFormal/OrbitSeven/CyclicClassFourierStatement.lean) · [Three-class score](KeyaiFormal/OrbitSeven/TernaryClassStatement.lean) · [Russian explanation](../proofs/large-set-membership.md)
+
+For contiguous windows, the coordinate representative, bit offsets, arbitrary joint decision, full and punctured baselines are explicit. The analytic mixed-moment estimate is a hypothesis. The extension to arbitrary binary tables uses normalized two-dimensional Fourier coefficients and a repeated-block transform. [Exact 32-bit window statement](KeyaiFormal/OrbitSeven/WindowPairStatements.lean) · [Single window](KeyaiFormal/OrbitSeven/SingleWindowAgreement.lean) · [Normalized block transform](KeyaiFormal/OrbitSeven/BlockFourierStretch.lean) · [Two-dimensional Boolean mass](KeyaiFormal/OrbitSeven/BivariateBooleanMass.lean)
+
 ## Identities for signs of least nonnegative residues under a cubic unit
 
 | Proposition | Proof |
@@ -211,3 +221,54 @@ The preceding index covers the 73 historical declarations. The aggregate audit a
 - `KeyaiFormal.SignWeights.endpointWeight`
 - `KeyaiFormal.SignWeights.closedWeight`
 - `KeyaiFormal.SignWeights.incompatibleWeights`
+
+## Pole orders and separation of opposite triples
+
+| Exact statement | Lean proof |
+| --- | --- |
+| Odd rational functions of pole order at most six have the form y(αx+β) | [rational_odd_pole_le_six_iff](KeyaiFormal/OrbitSeven/OddPoleAtInfinity.lean) |
+| Projection to the odd part preserves every upper bound on pole order | [oddPart_pole_bound](KeyaiFormal/OrbitSeven/OddProjection.lean) |
+| A separator of pole order at most six forces a triple of collinear points to lie on a horizontal line | [separator_line_horizontal](KeyaiFormal/OrbitSeven/OddProjection.lean) |
+| For three points with distinct abscissas on a nonhorizontal line, separation with pole bound d is possible exactly when each ordinate is nonzero and d ≥ 7 | [separator_exact_seven](KeyaiFormal/OrbitSeven/ExactSeven.lean) |
+
+The two marked-point results have separate [statement types](KeyaiFormal/OrbitSeven/MarkedStatements.lean). For any point P of order seven the least pole order is three if P and 2P have the same ordinate, and seven otherwise. On a smooth short curve of nonzero j-invariant the least order is always seven. [Marked-point proof](KeyaiFormal/OrbitSeven/OrderSevenMinimum.lean) · [Nonzero j-invariant](KeyaiFormal/OrbitSeven/NonzeroJ.lean)
+
+Over an algebraically closed field of characteristic zero, a smooth short curve with j=0 has exactly two subgroups with minimum three and six with minimum seven. The proof also counts all eight cyclic subgroups and all 49 points killed by seven. [Exact counts](KeyaiFormal/OrbitSeven/CountStatements.lean) · [Proof](KeyaiFormal/OrbitSeven/GeometricCounts.lean)
+
+The threshold is invariant under changing generators and under extending scalars for an already rational marked point. It is always seven over an ordered field. For a short smooth j=0 curve, the count over the ground field is the number of primitive cube roots passing the simultaneous cube and square tests. [Statement types](KeyaiFormal/OrbitSeven/FieldStatements.lean) · [Change of marking](KeyaiFormal/OrbitSeven/GeneratorInvariant.lean) · [Base change](KeyaiFormal/OrbitSeven/MarkedExtension.lean) · [Ordered fields](KeyaiFormal/OrbitSeven/FieldOfDefinition.lean) · [Rationally generated lines](KeyaiFormal/OrbitSeven/RationalLines.lean)
+
+The finite paired-interpolation theorem identifies the exact bound for any finite collection with distinct abscissas and nonzero ordinates. The norm-filtration theorem identifies the pole bound on every affine section with the degree bound on its norm. With poles allowed anywhere, the minimum function-field degree on the original order-seven marking is exactly three. [Statement types](KeyaiFormal/OrbitSeven/InterpolationStatements.lean) · [Paired interpolation](KeyaiFormal/OrbitSeven/PairedInterpolation.lean) · [Norm filtration](KeyaiFormal/OrbitSeven/WeightedPole.lean) · [Free-pole theorem](KeyaiFormal/OrbitSeven/FreePoleMinimum.lean)
+
+For every prime q≥5, separating the two index-two multiplicative cosets of indices on a marked cyclic subgroup has minimum rational-map degree (q−1)/2 with unrestricted poles. The two bounds use the same function-field invariant. [Statement](KeyaiFormal/OrbitSeven/PrimeStatements.lean) · [Proof](KeyaiFormal/OrbitSeven/PrimeCosetMinimum.lean)
+
+For two disjoint nonempty sets of m distinct affine points whose sums are both the identity, the minimum map degree is exactly m. The result applies to any two distinct cosets of any nontrivial multiplicative subgroup of a prime field. A finite rational fibre gives the general lower bound. For the index-two case there is also a sharp result counting affine poles with multiplicity among functions regular at O. [Statements](KeyaiFormal/OrbitSeven/FibreStatements.lean) · [Balanced sets and arbitrary cosets](KeyaiFormal/OrbitSeven/BalancedFibres.lean) · [Pole length](KeyaiFormal/OrbitSeven/PoleLengthMinimum.lean)
+
+The four coordinate-level types and their hypotheses are in [Statements.lean](KeyaiFormal/OrbitSeven/Statements.lean). The [mathematical note](../proofs/opposite-triples.md) explains why the position of the pole matters.
+
+### Arbitrary paired labels
+
+The two interpolating polynomials for the even and odd parts determine the least allowed order at infinity. Their degrees carry weights two and two with a shift of three for the odd part. At a point fixed by negation the labels must agree. [Statement](KeyaiFormal/OrbitSeven/TwoSidedStatements.lean) · [Proof](KeyaiFormal/OrbitSeven/TwoSidedInterpolation.lean)
+
+### Equal group sums and a uniform upper bound
+
+For two disjoint nonempty reduced affine rational point sets of size m on a characteristic-zero short elliptic curve, equality of the sums of the points implies that the smallest separator degree is m. When E(K) is infinite, arbitrary such sets can be separated in degree at most m+1. [Precise statement types](KeyaiFormal/OrbitSeven/EqualSumStatements.lean) · [Minimum](KeyaiFormal/OrbitSeven/EqualSumMinimum.lean) · [Extension argument](KeyaiFormal/OrbitSeven/UnequalSumUpper.lean)
+
+### Sharp affine pole length
+
+For functions regular at O the minimum affine pole length equals m or m+1 according to equality of the sums, assuming E(K) infinite. Equal sums admit the same witness for exact field degree and affine pole length. The cuspidal cubic illustrates the smoothness boundary for the field-degree converse. [Exact types](KeyaiFormal/OrbitSeven/PolarStatements.lean) · [Full proof](KeyaiFormal/OrbitSeven/PolarLengthClassification.lean) · [Cusp](KeyaiFormal/OrbitSeven/SingularCounterexample.lean)
+
+The dichotomy also applies to finite rational point groups of size greater than 4m+2. At distinct smooth rational affine points over any field, the jet algebra of orders rᵢ has dimension Σrᵢ. [Exact statement types](KeyaiFormal/OrbitSeven/FiniteAndJetStatements.lean)
+
+### Field degree on normal models and weighted divisors
+
+For an integrally closed affine coordinate ring and an infinite group of rational points, unrestricted minimum field degree is m or m+1 according to the group sums. The weighted principal divisor criterion is also formalized for disjoint nonzero rational point supports, with full numerator and denominator ideals and a unit at infinity. [Statement types](KeyaiFormal/OrbitSeven/NormalAndWeightedStatements.lean) · [Field proof](KeyaiFormal/OrbitSeven/NormalFieldDichotomy.lean) · [Weighted proof](KeyaiFormal/OrbitSeven/WeightedProjective.lean)
+
+Supporting lemmas for the smooth-model specialization give a quadratic presentation of every function, squarefreeness of the cubic under the discriminant condition, and polynomial coefficients for a quadratic element and its conjugate when both are integral. See `coefficients_of_integral_conjugates` in [quadratic normality](KeyaiFormal/OrbitSeven/QuadraticNormality.lean) and the [fraction presentation](KeyaiFormal/OrbitSeven/QuadraticFractions.lean).
+
+For smooth short curves, integral closedness is derived from the discriminant condition. The unrestricted field-degree dichotomy now requires only smoothness, characteristic zero and an infinite rational point group, in addition to the hypotheses on the marked sets. [Exact type](KeyaiFormal/OrbitSeven/SmoothFieldStatements.lean) · [Specialization](KeyaiFormal/OrbitSeven/SmoothFieldDichotomy.lean) · [Normality](KeyaiFormal/OrbitSeven/SmoothAffineNormality.lean)
+
+### Arbitrary rational point groups
+
+For the marked affine sets of size m the minimum affine pole length is m or m+1, according to equality of group sums. On the smooth short curve the same formula holds for unrestricted field degree, and a single function realizes both minima. The extension may repeat a mark or use O. This removes the cardinality hypotheses from the earlier versions. [Closed statement types](KeyaiFormal/OrbitSeven/ArbitraryGroupStatements.lean) · [Three proofs](KeyaiFormal/OrbitSeven/ArbitraryGroupMinimum.lean)
+
+The explicit degree-two function for (0,±4) on y²=x³+16 is checked in the [rational example](KeyaiFormal/OrbitSeven/RationalThreeExample.lean). On a smooth short curve, a nonconstant function with rational affine pole support has field degree equal to the greater of the affine zero and pole lengths. [Exact types](KeyaiFormal/OrbitSeven/ResidualExamples.lean) · [Proof of the degree identity](KeyaiFormal/OrbitSeven/SplitFibreDegree.lean)

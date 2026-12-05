@@ -158,4 +158,225 @@ example : KeyaiFormal.SignWeights.IncompatibleWeightsStatement := @KeyaiFormal.S
 #print axioms KeyaiFormal.SignWeights.closedWeight
 #print axioms KeyaiFormal.SignWeights.incompatibleWeights
 
+example : OrbitSeven.RationalOddNormalForm := @OrbitSeven.rational_odd_pole_le_six_iff
+example : OrbitSeven.OddProjectionBound := @OrbitSeven.oddPart_pole_bound
+example : OrbitSeven.SeparatorLineHorizontal := @OrbitSeven.separator_line_horizontal
+
+#print axioms OrbitSeven.rational_odd_pole_le_six_iff
+#print axioms OrbitSeven.oddPart_pole_bound
+#print axioms OrbitSeven.separator_line_horizontal
+
+example : OrbitSeven.ExactSeven := @OrbitSeven.separator_exact_seven
+#print axioms OrbitSeven.separator_exact_seven
+
+example : OrbitSeven.MarkedMinimum := @OrbitSeven.order_seven_minimum
+#print axioms OrbitSeven.order_seven_minimum
+
+example : OrbitSeven.NonzeroJMinimum := @OrbitSeven.nonzero_j_exact_seven
+#print axioms OrbitSeven.nonzero_j_exact_seven
+
+example : OrbitSeven.GeometricPoleCounts := @OrbitSeven.geometric_counts
+#print axioms OrbitSeven.geometric_counts
+
+example : OrbitSeven.MarkingIndependent := @OrbitSeven.orbitSeparator_generator_iff
+#print axioms OrbitSeven.orbitSeparator_generator_iff
+
+example : OrbitSeven.MarkingBaseChange := @OrbitSeven.orbitSeparator_baseChange_iff
+#print axioms OrbitSeven.orbitSeparator_baseChange_iff
+
+example : OrbitSeven.OrderedMinimum := @OrbitSeven.ordered_minimum_seven
+#print axioms OrbitSeven.ordered_minimum_seven
+
+example : OrbitSeven.RationalLineCount := @OrbitSeven.ncard_rational_exceptional
+#print axioms OrbitSeven.ncard_rational_exceptional
+
+example : OrbitSeven.PairedMinimum := @OrbitSeven.paired_interpolation_exact
+#print axioms OrbitSeven.paired_interpolation_exact
+
+example : OrbitSeven.NormPoleFiltration := @OrbitSeven.pole_iff_norm_degree
+#print axioms OrbitSeven.pole_iff_norm_degree
+
+example : OrbitSeven.FreeMinimum := @OrbitSeven.FreePole.free_separator_iff
+#print axioms OrbitSeven.FreePole.free_separator_iff
+
+example : OrbitSeven.PrimeCosetMinimum := @OrbitSeven.prime_coset_minimum
+#print axioms OrbitSeven.prime_coset_minimum
+
+example : OrbitSeven.CubicFibreObstruction := @OrbitSeven.fibre_card_le_rank
+#print axioms OrbitSeven.fibre_card_le_rank
+
+example : OrbitSeven.BalancedMinimum := @OrbitSeven.BalancedFibres.zero_sum_minimum
+#print axioms OrbitSeven.BalancedFibres.zero_sum_minimum
+
+example : OrbitSeven.CosetPoleLength := @OrbitSeven.prime_coset_pole_length
+#print axioms OrbitSeven.prime_coset_pole_length
+
+example : OrbitSeven.TwoSidedMinimum := @OrbitSeven.two_sided_interpolation_exact
+#print axioms OrbitSeven.two_sided_interpolation_exact
+
+example : OrbitSeven.EqualGroupSumMinimum := @OrbitSeven.PrescribedDivisors.equal_sum_minimum
+#print axioms OrbitSeven.PrescribedDivisors.equal_sum_minimum
+
+example : OrbitSeven.AtMostOneExtra := @OrbitSeven.PrescribedDivisors.one_extra_suffices
+#print axioms OrbitSeven.PrescribedDivisors.one_extra_suffices
+
+example : OrbitSeven.SimultaneouslySharp := @OrbitSeven.PrescribedDivisors.equal_sum_sharp_witness
+#print axioms OrbitSeven.PrescribedDivisors.equal_sum_sharp_witness
+
+example : OrbitSeven.PolarDichotomy := @OrbitSeven.PrescribedDivisors.polar_length_minimum
+#print axioms OrbitSeven.PrescribedDivisors.polar_length_minimum
+
+example : OrbitSeven.CuspFibreExample := @OrbitSeven.SingularCounterexample.cusp_singletons
+#print axioms OrbitSeven.SingularCounterexample.cusp_singletons
+
+example : OrbitSeven.FinitePolarDichotomy := @OrbitSeven.PrescribedDivisors.polar_length_minimum_of_card
+#print axioms OrbitSeven.PrescribedDivisors.polar_length_minimum_of_card
+
+example : OrbitSeven.JetLengthAtMarkedPoints := @OrbitSeven.PointJets.weighted_point_length
+#print axioms OrbitSeven.PointJets.weighted_point_length
+
+example : OrbitSeven.NormalFieldMinimum := @OrbitSeven.PrescribedDivisors.normal_field_degree_minimum
+#print axioms OrbitSeven.PrescribedDivisors.normal_field_degree_minimum
+
+example : OrbitSeven.WeightedProjectiveDivisor := @OrbitSeven.PointJets.weighted_projective_iff
+#print axioms OrbitSeven.PointJets.weighted_projective_iff
+
+example : OrbitSeven.SmoothFieldMinimum := @OrbitSeven.PrescribedDivisors.smooth_field_degree_minimum
+#print axioms OrbitSeven.PrescribedDivisors.smooth_field_degree_minimum
+
+example : OrbitSeven.ArbitraryGroupPoleMinimum := @OrbitSeven.PrescribedDivisors.unrestricted_polar_length
+#print axioms OrbitSeven.PrescribedDivisors.unrestricted_polar_length
+
+example : OrbitSeven.ArbitraryGroupFieldMinimum := @OrbitSeven.PrescribedDivisors.unrestricted_field_degree
+#print axioms OrbitSeven.PrescribedDivisors.unrestricted_field_degree
+
+example : OrbitSeven.ArbitraryGroupJointWitness := @OrbitSeven.PrescribedDivisors.simultaneous_minimum
+#print axioms OrbitSeven.PrescribedDivisors.simultaneous_minimum
+
+example : OrbitSeven.RationalTripleSeparator := @OrbitSeven.rational_triple_separator_checked
+#print axioms OrbitSeven.rational_triple_separator_checked
+
+example : OrbitSeven.SplitPolarDegree := @OrbitSeven.PrescribedDivisors.rank_eq_max_of_split_poles
+#print axioms OrbitSeven.PrescribedDivisors.rank_eq_max_of_split_poles
+
+example : OrbitSeven.ExactSignPolarBound := @OrbitSeven.InfinityFibre.canonical_exact_lower
+#print axioms OrbitSeven.InfinityFibre.canonical_exact_lower
+
+example : OrbitSeven.EvenExactSignFieldBound := @OrbitSeven.InfinityFibre.canonical_even_rank_lower
+#print axioms OrbitSeven.InfinityFibre.canonical_even_rank_lower
+
+example : OrbitSeven.SignAgreementBound := @OrbitSeven.CanonicalAgreement.full_le_twice_degree
+#print axioms OrbitSeven.CanonicalAgreement.full_le_twice_degree
+
+example : OrbitSeven.StandardSignDepthBound := @OrbitSeven.StandardOrder.exact_sign_depth
+#print axioms OrbitSeven.StandardOrder.exact_sign_depth
+
+example : OrbitSeven.ExactBitFieldBound := @OrbitSeven.InfinityFibre.bit_rank_lower
+#print axioms OrbitSeven.InfinityFibre.bit_rank_lower
+
+example : OrbitSeven.StandardBitDepthBound := @OrbitSeven.StandardOrder.exact_bit_depth
+#print axioms OrbitSeven.StandardOrder.exact_bit_depth
+
+example : OrbitSeven.RawBitAgreementBound := @OrbitSeven.CanonicalAgreement.full_bits_le_of_depth
+#print axioms OrbitSeven.CanonicalAgreement.full_bits_le_of_depth
+
+example : OrbitSeven.StandardBitMajorityDepthBound := @OrbitSeven.StandardOrder.raw_bit_majority_depth
+#print axioms OrbitSeven.StandardOrder.raw_bit_majority_depth
+
+example : OrbitSeven.EqualityFlagAgreementBound := @OrbitSeven.FibreObservation.canonical_equality_flags_bound
+#print axioms OrbitSeven.FibreObservation.canonical_equality_flags_bound
+
+example : OrbitSeven.AdaptiveEqualityAgreementBound := @OrbitSeven.FibreObservation.canonical_adaptive_equality_bound
+#print axioms OrbitSeven.FibreObservation.canonical_adaptive_equality_bound
+
+example : OrbitSeven.LargeSetOrdinateBound := @OrbitSeven.PairObservation.canonical_ordinate_membership_bound
+#print axioms OrbitSeven.PairObservation.canonical_ordinate_membership_bound
+
+example : OrbitSeven.LargeSetCellBound := @OrbitSeven.PartitionDiscrepancy.smaller_class_bound
+#print axioms OrbitSeven.PartitionDiscrepancy.smaller_class_bound
+
+example : OrbitSeven.LargeSetEndpointSharpness := @OrbitSeven.OrdinateReflection.Seven.three_endpoint_pairs
+#print axioms OrbitSeven.OrdinateReflection.Seven.three_endpoint_pairs
+
+example : OrbitSeven.LargeSetToyExample := @OrbitSeven.LargeSetScopeExample.best_agreements
+#print axioms OrbitSeven.LargeSetScopeExample.best_agreements
+
+example : OrbitSeven.LargeSetIntervalParameterBounds := @OrbitSeven.IntervalParameters.standard_bounds
+#print axioms OrbitSeven.IntervalParameters.standard_bounds
+
+example : OrbitSeven.FieldIntervalMass := @OrbitSeven.IntervalFourier.ft_nonzero_mass_le
+#print axioms OrbitSeven.IntervalFourier.ft_nonzero_mass_le
+
+example : OrbitSeven.OrdinateIntervalTransfer := @OrbitSeven.IntervalDiscrepancy.single_interval
+#print axioms OrbitSeven.IntervalDiscrepancy.single_interval
+
+example : OrbitSeven.CoordinateRectangleTransfer := @OrbitSeven.IntervalDiscrepancy.rectangle
+#print axioms OrbitSeven.IntervalDiscrepancy.rectangle
+
+example : OrbitSeven.StableCubicOrdinateScalar := @OrbitSeven.CubicOrdinate.scalar_of_stable
+#print axioms OrbitSeven.CubicOrdinate.scalar_of_stable
+
+example : OrbitSeven.CubicOrdinateProbability := @OrbitSeven.CubicOrbitAgreement.ordinate_probability_le
+#print axioms OrbitSeven.CubicOrbitAgreement.ordinate_probability_le
+
+example : OrbitSeven.StandardCubicOrdinateProbability := @OrbitSeven.CubicOrbitAgreement.standard_ordinate_probability_lt
+#print axioms OrbitSeven.CubicOrbitAgreement.standard_ordinate_probability_lt
+
+example : OrbitSeven.TernaryScoreEnvelope := @OrbitSeven.TernaryClassDiscrepancy.ternary_envelope
+#print axioms OrbitSeven.TernaryClassDiscrepancy.ternary_envelope
+
+example : OrbitSeven.SignedObservation.SignedMomentTransfer := @OrbitSeven.SignedObservation.signed_moment
+#print axioms OrbitSeven.SignedObservation.signed_moment
+
+example : OrbitSeven.SignedObservation.SquareClassParameters := @OrbitSeven.SignedObservation.square_class_parameters
+#print axioms OrbitSeven.SignedObservation.square_class_parameters
+
+example : OrbitSeven.CyclicSubsetMassBound := @OrbitSeven.CyclicClassFourier.class_mass
+#print axioms OrbitSeven.CyclicClassFourier.class_mass
+
+example : OrbitSeven.CyclicSubsetTransferBound := @OrbitSeven.CyclicClassFourier.class_transfer
+#print axioms OrbitSeven.CyclicClassFourier.class_transfer
+
+example : OrbitSeven.LiteralStandardOrdinateProbability := @OrbitSeven.StandardCubicModel.literal_ordinate_probability_lt
+#print axioms OrbitSeven.StandardCubicModel.literal_ordinate_probability_lt
+
+example : OrbitSeven.SignedObservation.IndicatorScoreTransfer := @OrbitSeven.SignedObservation.indicator_score_transfer
+#print axioms OrbitSeven.SignedObservation.indicator_score_transfer
+
+example : OrbitSeven.OrderOnlyOrdinateProbability := @OrbitSeven.StandardCubicModel.ordinate_probability_of_order
+#print axioms OrbitSeven.StandardCubicModel.ordinate_probability_of_order
+
+example : OrbitSeven.DigitFourier.OrdinateDigitAgreement := @OrbitSeven.DigitFourier.ordinate_digit_agreement
+#print axioms OrbitSeven.DigitFourier.ordinate_digit_agreement
+
+example : OrbitSeven.BivariateFourierDiscrepancy := @OrbitSeven.BivariateTransfer.discrepancy
+#print axioms OrbitSeven.BivariateTransfer.discrepancy
+
+example : OrbitSeven.PairedDigits.PairedDigitAgreement := @OrbitSeven.PairedDigits.paired_digit_agreement
+#print axioms OrbitSeven.PairedDigits.paired_digit_agreement
+
+example : OrbitSeven.CellScore.CanonicalCellScore := @OrbitSeven.CellScore.canonical_cell_score
+#print axioms OrbitSeven.CellScore.canonical_cell_score
+
+example : OrbitSeven.SingleWindow.SingleWindowAgreement := @OrbitSeven.SingleWindow.single_window_agreement
+#print axioms OrbitSeven.SingleWindow.single_window_agreement
+
+example : OrbitSeven.StandardPairWindow32Agreement := @OrbitSeven.WindowPairAgreement.window_pair32
+#print axioms OrbitSeven.WindowPairAgreement.window_pair32
+
+example : OrbitSeven.BivariateBoolean.BivariateBooleanMass := @OrbitSeven.BivariateBoolean.bivariate_boolean_mass
+#print axioms OrbitSeven.BivariateBoolean.bivariate_boolean_mass
+
+example : OrbitSeven.BucketPairTransfer.BucketPairAgreement := @OrbitSeven.BucketPairTransfer.bucket_pair_agreement
+#print axioms OrbitSeven.BucketPairTransfer.bucket_pair_agreement
+
+example : OrbitSeven.SingleWindowSpectrum.SharpSingleWindowAgreement := @OrbitSeven.SingleWindowSpectrum.sharp_single_window
+#print axioms OrbitSeven.SingleWindowSpectrum.sharp_single_window
+
+example : OrbitSeven.SpectralWindow32Agreement := @OrbitSeven.WindowWordAgreement.window32_lt
+#print axioms OrbitSeven.WindowWordAgreement.window32_lt
+
+example : OrbitSeven.SpectralLow64Agreement := @OrbitSeven.WindowWordAgreement.low64_lt
+#print axioms OrbitSeven.WindowWordAgreement.low64_lt
+
 end ParityLabAudit
