@@ -238,3 +238,7 @@ The four coordinate-level types and their hypotheses are in [Statements.lean](Ke
 ### Arbitrary paired labels
 
 The two interpolating polynomials for the even and odd parts determine the least allowed order at infinity. Their degrees carry weights two and two with a shift of three for the odd part. At a point fixed by negation the labels must agree. [Statement](KeyaiFormal/OrbitSeven/TwoSidedStatements.lean) · [Proof](KeyaiFormal/OrbitSeven/TwoSidedInterpolation.lean)
+
+### Equal group sums and a uniform upper bound
+
+For two disjoint nonempty reduced affine rational point sets of size m on a characteristic-zero short elliptic curve, equality of the sums of the points implies that the smallest separator degree is m. When E(K) is infinite, arbitrary such sets can be separated in degree at most m+1. [Precise statement types](KeyaiFormal/OrbitSeven/EqualSumStatements.lean) · [Minimum](KeyaiFormal/OrbitSeven/EqualSumMinimum.lean) · [Extension argument](KeyaiFormal/OrbitSeven/UnequalSumUpper.lean)

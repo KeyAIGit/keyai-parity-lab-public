@@ -214,4 +214,10 @@ example : OrbitSeven.CosetPoleLength := @OrbitSeven.prime_coset_pole_length
 example : OrbitSeven.TwoSidedMinimum := @OrbitSeven.two_sided_interpolation_exact
 #print axioms OrbitSeven.two_sided_interpolation_exact
 
+example : OrbitSeven.EqualGroupSumMinimum := @OrbitSeven.PrescribedDivisors.equal_sum_minimum
+#print axioms OrbitSeven.PrescribedDivisors.equal_sum_minimum
+
+example : OrbitSeven.AtMostOneExtra := @OrbitSeven.PrescribedDivisors.one_extra_suffices
+#print axioms OrbitSeven.PrescribedDivisors.one_extra_suffices
+
 end ParityLabAudit

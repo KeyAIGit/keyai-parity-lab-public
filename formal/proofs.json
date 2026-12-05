@@ -378,5 +378,13 @@
   {
     "statement": "OrbitSeven.TwoSidedMinimum",
     "proof": "OrbitSeven.two_sided_interpolation_exact"
+  },
+  {
+    "statement": "OrbitSeven.EqualGroupSumMinimum",
+    "proof": "OrbitSeven.PrescribedDivisors.equal_sum_minimum"
+  },
+  {
+    "statement": "OrbitSeven.AtMostOneExtra",
+    "proof": "OrbitSeven.PrescribedDivisors.one_extra_suffices"
   }
 ]
