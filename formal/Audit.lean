@@ -202,4 +202,13 @@ example : OrbitSeven.FreeMinimum := @OrbitSeven.FreePole.free_separator_iff
 example : OrbitSeven.PrimeCosetMinimum := @OrbitSeven.prime_coset_minimum
 #print axioms OrbitSeven.prime_coset_minimum
 
+example : OrbitSeven.CubicFibreObstruction := @OrbitSeven.fibre_card_le_rank
+#print axioms OrbitSeven.fibre_card_le_rank
+
+example : OrbitSeven.BalancedMinimum := @OrbitSeven.BalancedFibres.zero_sum_minimum
+#print axioms OrbitSeven.BalancedFibres.zero_sum_minimum
+
+example : OrbitSeven.CosetPoleLength := @OrbitSeven.prime_coset_pole_length
+#print axioms OrbitSeven.prime_coset_pole_length
+
 end ParityLabAudit

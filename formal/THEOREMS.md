@@ -231,4 +231,6 @@ The finite paired-interpolation theorem identifies the exact bound for any finit
 
 For every prime q≥5, separating the two index-two multiplicative cosets of indices on a marked cyclic subgroup has minimum rational-map degree (q−1)/2 with unrestricted poles. The two bounds use the same function-field invariant. [Statement](KeyaiFormal/OrbitSeven/PrimeStatements.lean) · [Proof](KeyaiFormal/OrbitSeven/PrimeCosetMinimum.lean)
 
+For two disjoint nonempty sets of m distinct affine points whose sums are both the identity, the minimum map degree is exactly m. The result applies to any two distinct cosets of any nontrivial multiplicative subgroup of a prime field. A finite rational fibre gives the general lower bound. For the index-two case there is also a sharp result counting affine poles with multiplicity among functions regular at O. [Statements](KeyaiFormal/OrbitSeven/FibreStatements.lean) · [Balanced sets and arbitrary cosets](KeyaiFormal/OrbitSeven/BalancedFibres.lean) · [Pole length](KeyaiFormal/OrbitSeven/PoleLengthMinimum.lean)
+
 The four coordinate-level types and their hypotheses are in [Statements.lean](KeyaiFormal/OrbitSeven/Statements.lean). The [mathematical note](../proofs/opposite-triples.md) explains why the position of the pole matters.

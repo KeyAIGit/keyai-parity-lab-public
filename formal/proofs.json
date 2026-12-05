@@ -362,5 +362,17 @@
   {
     "statement": "OrbitSeven.PrimeCosetMinimum",
     "proof": "OrbitSeven.prime_coset_minimum"
+  },
+  {
+    "statement": "OrbitSeven.CubicFibreObstruction",
+    "proof": "OrbitSeven.fibre_card_le_rank"
+  },
+  {
+    "statement": "OrbitSeven.BalancedMinimum",
+    "proof": "OrbitSeven.BalancedFibres.zero_sum_minimum"
+  },
+  {
+    "statement": "OrbitSeven.CosetPoleLength",
+    "proof": "OrbitSeven.prime_coset_pole_length"
   }
 ]

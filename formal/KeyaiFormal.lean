@@ -44,3 +44,7 @@ import KeyaiFormal.OrbitSeven.RationalExample
 import KeyaiFormal.OrbitSeven.InfinityDegree
 import KeyaiFormal.OrbitSeven.PrimeStatements
 import KeyaiFormal.OrbitSeven.PrimeCosetMinimum
+import KeyaiFormal.OrbitSeven.FibreStatements
+import KeyaiFormal.OrbitSeven.PoleLengthMinimum
+import KeyaiFormal.OrbitSeven.BalancedFibres
+import KeyaiFormal.OrbitSeven.CosetTransport
