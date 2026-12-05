@@ -242,3 +242,9 @@ The two interpolating polynomials for the even and odd parts determine the least
 ### Equal group sums and a uniform upper bound
 
 For two disjoint nonempty reduced affine rational point sets of size m on a characteristic-zero short elliptic curve, equality of the sums of the points implies that the smallest separator degree is m. When E(K) is infinite, arbitrary such sets can be separated in degree at most m+1. [Precise statement types](KeyaiFormal/OrbitSeven/EqualSumStatements.lean) · [Minimum](KeyaiFormal/OrbitSeven/EqualSumMinimum.lean) · [Extension argument](KeyaiFormal/OrbitSeven/UnequalSumUpper.lean)
+
+### Sharp affine pole length
+
+For functions regular at O the minimum affine pole length equals m or m+1 according to equality of the sums, assuming E(K) infinite. Equal sums admit the same witness for exact field degree and affine pole length. The cuspidal cubic illustrates the smoothness boundary for the field-degree converse. [Exact types](KeyaiFormal/OrbitSeven/PolarStatements.lean) · [Full proof](KeyaiFormal/OrbitSeven/PolarLengthClassification.lean) · [Cusp](KeyaiFormal/OrbitSeven/SingularCounterexample.lean)
+
+The dichotomy also applies to finite rational point groups of size greater than 4m+2. At distinct smooth rational affine points over any field, the jet algebra of orders rᵢ has dimension Σrᵢ. [Exact statement types](KeyaiFormal/OrbitSeven/FiniteAndJetStatements.lean)

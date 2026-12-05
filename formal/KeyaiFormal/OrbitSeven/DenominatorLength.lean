@@ -121,11 +121,12 @@ open InfinityChart
 /-- A regular function at infinity with m distinct marked affine points in its
     one-fibre has at least m poles counted by affine colength, regardless of
     whether its denominator ideal is principal. -/
-theorem free_length_lower [DecidableEq K] [CharZero K] (h₁ : W.a₁=0) (h₂ : W.a₂=0) (h₃ : W.a₃=0)
+theorem free_length_lower_with_equality [DecidableEq K] [CharZero K] (h₁ : W.a₁=0) (h₂ : W.a₂=0) (h₃ : W.a₃=0)
     {ι : Type*} [Fintype ι] (p : ι → W.Point) (hi : Function.Injective p)
     (hn : ∀ i, p i ≠ 0) (F : W.FunctionField) (k : ℕ)
     (hreg : RegularAtInfinityWithPoleLength W h₁ h₂ h₃ F k) (hne : F ≠ 1)
-    (hv : ∀ i, HasFiniteValue W F 1 (p i)) : Fintype.card ι ≤ k := by
+    (hv : ∀ i, HasFiniteValue W F 1 (p i)) : Fintype.card ι ≤ k ∧
+      (Fintype.card ι = k → denominatorIdeal W (F-1)⁻¹ = ∏ i, pointIntegralIdeal W (p i)) := by
   classical
   obtain ⟨hlen,g,a,b,hb,_,hf,eg⟩ := hreg
   let φ := algebraMap W.CoordinateRing W.FunctionField
@@ -176,6 +177,27 @@ theorem free_length_lower [DecidableEq K] [CharZero K] (h₁ : W.a₁=0) (h₂ :
     (Ideal.Quotient.factor_surjective hle)
   have e : Module.finrank K (W.CoordinateRing ⧸ J) = Fintype.card ι :=
     (quotientProductEquiv W p hi hn).toLinearEquiv.finrank_eq.trans (Module.finrank_fintype_fun_eq_card K)
-  exact e ▸ h.trans hnD
+  refine ⟨e ▸ h.trans hnD, ?_⟩
+  intro heq
+  let f := (Ideal.Quotient.factorₐ K hle).toLinearMap
+  haveI : Module.Finite K (W.CoordinateRing ⧸ J) := Module.Finite.of_surjective f
+    (Ideal.Quotient.factor_surjective hle)
+  have fd : Module.finrank K (W.CoordinateRing ⧸ D) = Module.finrank K (W.CoordinateRing ⧸ J) := by omega
+  have hinj : Function.Injective f := (LinearMap.injective_iff_surjective_of_finrank_eq_finrank fd).mpr
+    (Ideal.Quotient.factor_surjective hle)
+  refine le_antisymm hle ?_
+  intro t ht
+  apply Ideal.Quotient.eq_zero_iff_mem.mp
+  apply hinj
+  change Ideal.Quotient.mk J t = _
+  rw [map_zero, Ideal.Quotient.eq_zero_iff_mem]
+  exact ht
+
+theorem free_length_lower [DecidableEq K] [CharZero K] (h₁ : W.a₁=0) (h₂ : W.a₂=0) (h₃ : W.a₃=0)
+    {ι : Type*} [Fintype ι] (p : ι → W.Point) (hi : Function.Injective p)
+    (hn : ∀ i, p i ≠ 0) (F : W.FunctionField) (k : ℕ)
+    (hreg : RegularAtInfinityWithPoleLength W h₁ h₂ h₃ F k) (hne : F ≠ 1)
+    (hv : ∀ i, HasFiniteValue W F 1 (p i)) : Fintype.card ι ≤ k :=
+  (free_length_lower_with_equality W h₁ h₂ h₃ p hi hn F k hreg hne hv).1
 
 end OrbitSeven

@@ -7,7 +7,7 @@ open scoped nonZeroDivisors
 namespace OrbitSeven.PrescribedDivisors
 open FreePole
 
-private theorem mobius_adjoin {K M : Type*} [Field K] [Field M] [CharZero M] [Algebra K M]
+theorem mobius_adjoin {K M : Type*} [Field K] [Field M] [CharZero M] [Algebra K M]
     (f : M) (h : 1+f≠0) : IntermediateField.adjoin K {(1-f)/(1+f)} = IntermediateField.adjoin K {f} := by
   let g := (1-f)/(1+f)
   have t : 1+g≠0 := by

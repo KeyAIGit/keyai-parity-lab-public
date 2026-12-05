@@ -220,4 +220,19 @@ example : OrbitSeven.EqualGroupSumMinimum := @OrbitSeven.PrescribedDivisors.equa
 example : OrbitSeven.AtMostOneExtra := @OrbitSeven.PrescribedDivisors.one_extra_suffices
 #print axioms OrbitSeven.PrescribedDivisors.one_extra_suffices
 
+example : OrbitSeven.SimultaneouslySharp := @OrbitSeven.PrescribedDivisors.equal_sum_sharp_witness
+#print axioms OrbitSeven.PrescribedDivisors.equal_sum_sharp_witness
+
+example : OrbitSeven.PolarDichotomy := @OrbitSeven.PrescribedDivisors.polar_length_minimum
+#print axioms OrbitSeven.PrescribedDivisors.polar_length_minimum
+
+example : OrbitSeven.CuspFibreExample := @OrbitSeven.SingularCounterexample.cusp_singletons
+#print axioms OrbitSeven.SingularCounterexample.cusp_singletons
+
+example : OrbitSeven.FinitePolarDichotomy := @OrbitSeven.PrescribedDivisors.polar_length_minimum_of_card
+#print axioms OrbitSeven.PrescribedDivisors.polar_length_minimum_of_card
+
+example : OrbitSeven.JetLengthAtMarkedPoints := @OrbitSeven.PointJets.weighted_point_length
+#print axioms OrbitSeven.PointJets.weighted_point_length
+
 end ParityLabAudit

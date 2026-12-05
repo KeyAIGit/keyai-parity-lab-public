@@ -50,3 +50,5 @@ import KeyaiFormal.OrbitSeven.BalancedFibres
 import KeyaiFormal.OrbitSeven.CosetTransport
 import KeyaiFormal.OrbitSeven.TwoSidedStatements
 import KeyaiFormal.OrbitSeven.EqualSumStatements
+import KeyaiFormal.OrbitSeven.PolarStatements
+import KeyaiFormal.OrbitSeven.FiniteAndJetStatements

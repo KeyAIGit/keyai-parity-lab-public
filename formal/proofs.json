@@ -386,5 +386,25 @@
   {
     "statement": "OrbitSeven.AtMostOneExtra",
     "proof": "OrbitSeven.PrescribedDivisors.one_extra_suffices"
+  },
+  {
+    "statement": "OrbitSeven.SimultaneouslySharp",
+    "proof": "OrbitSeven.PrescribedDivisors.equal_sum_sharp_witness"
+  },
+  {
+    "statement": "OrbitSeven.PolarDichotomy",
+    "proof": "OrbitSeven.PrescribedDivisors.polar_length_minimum"
+  },
+  {
+    "statement": "OrbitSeven.CuspFibreExample",
+    "proof": "OrbitSeven.SingularCounterexample.cusp_singletons"
+  },
+  {
+    "statement": "OrbitSeven.FinitePolarDichotomy",
+    "proof": "OrbitSeven.PrescribedDivisors.polar_length_minimum_of_card"
+  },
+  {
+    "statement": "OrbitSeven.JetLengthAtMarkedPoints",
+    "proof": "OrbitSeven.PointJets.weighted_point_length"
   }
 ]

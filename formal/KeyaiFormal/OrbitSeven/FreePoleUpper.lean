@@ -10,16 +10,16 @@ namespace OrbitSeven.FreePole
 
 variable {K : Type*} [Field K] (W : Affine K)
 
-private def affineY : W.FunctionField :=
+def affineY : W.FunctionField :=
   algebraMap _ _ (CoordinateRing.mk W Y)
 
-private theorem Y_ne_zero : affineY W ≠ 0 := by
+theorem Y_ne_zero : affineY W ≠ 0 := by
   intro h
   have hc := IsFractionRing.injective W.CoordinateRing W.FunctionField (h.trans (map_zero _).symm)
   have hd : CoordinateRing.mk W Y = line W 0 0 := by simp [line]
   exact line_ne_zero W 0 0 (hd ▸ hc)
 
-private theorem xy_equation (h₁ : W.a₁=0) (h₂ : W.a₂=0) (h₃ : W.a₃=0) :
+theorem xy_equation (h₁ : W.a₁=0) (h₂ : W.a₂=0) (h₃ : W.a₃=0) :
     affineY W ^ 2 = affineX W ^ 3 + algebraMap K W.FunctionField W.a₄ * affineX W +
       algebraMap K W.FunctionField W.a₆ := by
   have he := congrArg (algebraMap W.CoordinateRing W.FunctionField)
@@ -37,7 +37,7 @@ private theorem separator_times_ordinate (s t : K) : separator W s t * affineY W
   simp only [map_add,map_mul]
   rfl
 
-private theorem affine_mem (B : Type*) [Field B] [Algebra K B] [Algebra B W.FunctionField]
+theorem affine_mem (B : Type*) [Field B] [Algebra K B] [Algebra B W.FunctionField]
     [IsScalarTower K B W.FunctionField]
     (L : IntermediateField B W.FunctionField) (hx : affineX W ∈ L) (hy : affineY W ∈ L) :
     L = ⊤ := by
