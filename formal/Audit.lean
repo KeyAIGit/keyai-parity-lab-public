@@ -166,4 +166,7 @@ example : OrbitSeven.SeparatorLineHorizontal := @OrbitSeven.separator_line_horiz
 #print axioms OrbitSeven.oddPart_pole_bound
 #print axioms OrbitSeven.separator_line_horizontal
 
+example : OrbitSeven.ExactSeven := @OrbitSeven.separator_exact_seven
+#print axioms OrbitSeven.separator_exact_seven
+
 end ParityLabAudit

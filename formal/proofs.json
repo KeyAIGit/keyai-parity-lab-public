@@ -314,5 +314,9 @@
   {
     "statement": "OrbitSeven.SeparatorLineHorizontal",
     "proof": "OrbitSeven.separator_line_horizontal"
+  },
+  {
+    "statement": "OrbitSeven.ExactSeven",
+    "proof": "OrbitSeven.separator_exact_seven"
   }
 ]

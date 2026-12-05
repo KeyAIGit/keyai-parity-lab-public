@@ -1,6 +1,7 @@
 import KeyaiFormal.OrbitSeven.OddValues
+import KeyaiFormal.OrbitSeven.TripleSeparation
 
-/- Three public statements about exact pole order and separation on a short
+/- Public statements about exact pole order and separation on a short
    Weierstrass model. The pole test means extension to the local ring at infinity. -/
 open Polynomial WeierstrassCurve WeierstrassCurve.Affine
 open scoped Polynomial.Bivariate
@@ -31,5 +32,15 @@ def SeparatorLineHorizontal : Prop :=
       evalPoint W (oppositeEquation W h₁ h₃ p₀) f = -1 →
       evalPoint W (oppositeEquation W h₁ h₃ p₁) f = -1 →
       evalPoint W (oppositeEquation W h₁ h₃ p₂) f = -1 → s = 0
+
+/-- The bound is attained precisely when the two sets of labels are compatible. -/
+def ExactSeven : Prop :=
+  ∀ {K : Type u} [Field K] (W : Affine K)
+    (h₁ : W.a₁ = 0) (h₂ : W.a₂ = 0) (h₃ : W.a₃ = 0) [CharZero K]
+    {s t x₀ x₁ x₂ : K}, s ≠ 0 → x₀ ≠ x₁ → x₀ ≠ x₂ → x₁ ≠ x₂ →
+    ∀ (p₀ : W.Equation x₀ (s*x₀+t)) (p₁ : W.Equation x₁ (s*x₁+t))
+      (p₂ : W.Equation x₂ (s*x₂+t)) (d : ℕ),
+      SeparatorExists W h₁ h₂ h₃ p₀ p₁ p₂ d ↔
+        s*x₀+t ≠ 0 ∧ s*x₁+t ≠ 0 ∧ s*x₂+t ≠ 0 ∧ 7 ≤ d
 
 end OrbitSeven

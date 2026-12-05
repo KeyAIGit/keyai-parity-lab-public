@@ -219,5 +219,6 @@ The preceding index covers the 73 historical declarations. The aggregate audit a
 | Odd rational functions of pole order at most six have the form y(αx+β) | [rational_odd_pole_le_six_iff](KeyaiFormal/OrbitSeven/OddPoleAtInfinity.lean) |
 | Projection to the odd part preserves every upper bound on pole order | [oddPart_pole_bound](KeyaiFormal/OrbitSeven/OddProjection.lean) |
 | A separator of pole order at most six forces a triple of collinear points to lie on a horizontal line | [separator_line_horizontal](KeyaiFormal/OrbitSeven/OddProjection.lean) |
+| For three points with distinct abscissas on a nonhorizontal line, separation with pole bound d is possible exactly when each ordinate is nonzero and d ≥ 7 | [separator_exact_seven](KeyaiFormal/OrbitSeven/ExactSeven.lean) |
 
-All three types and their hypotheses are in [Statements.lean](KeyaiFormal/OrbitSeven/Statements.lean). The [mathematical note](../proofs/opposite-triples.md) explains why the position of the pole matters.
+The four types and their hypotheses are in [Statements.lean](KeyaiFormal/OrbitSeven/Statements.lean). The [mathematical note](../proofs/opposite-triples.md) explains why the position of the pole matters.

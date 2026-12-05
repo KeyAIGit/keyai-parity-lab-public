@@ -2,7 +2,7 @@
 
 [Читать по-русски](READ_PROOFS_RU.md) · [Lean theorem index](formal/THEOREMS.md) · [Written proofs](proofs/README.md)
 
-This edition collects **79 formally checked results** and **ten mathematical notes** from KeyAI ParityLab. Each entry in the [Lean index](formal/THEOREMS.md) points to its exact statement and proof. For a result that can be read without Lean, start with [what a symmetric observation can distinguish](proofs/symmetry.md). It proves that if a measurement gives the same value on two inputs with opposite labels, every decoder using only that measurement succeeds on exactly half the inputs in each uniformly sampled pair.
+This edition collects **80 formally checked results** and **ten mathematical notes** from KeyAI ParityLab. Each entry in the [Lean index](formal/THEOREMS.md) points to its exact statement and proof. For a result that can be read without Lean, start with [what a symmetric observation can distinguish](proofs/symmetry.md). It proves that if a measurement gives the same value on two inputs with opposite labels, every decoder using only that measurement succeeds on exactly half the inputs in each uniformly sampled pair.
 
 | Topic | Start here |
 | --- | --- |
@@ -13,7 +13,7 @@ This edition collects **79 formally checked results** and **ten mathematical not
 
 ## How much of the lab this covers
 
-We examined the four research repository branch tips. The pinned research tree contained 109 named final statements in its formal audit. This collection publishes 73 of them, including the four orbit-invariance proofs in the first release. Three additional theorems formalize an earlier written observation about signs. Three further results cover odd rational functions and the pole order needed to separate opposite triples. Several notes contain multiple propositions. Counts of written notes, helper lemmas and externally linked results are separate. See [scope and evidence](proofs/COVERAGE.md) and the [related public sources](proofs/related-public-results.md).
+We examined the four research repository branch tips. The pinned research tree contained 109 named final statements in its formal audit. This collection publishes 73 of them, including the four orbit-invariance proofs in the first release. Three additional theorems formalize an earlier written observation about signs. Four further results cover odd rational functions and the pole order needed to separate opposite triples. Several notes contain multiple propositions. Counts of written notes, helper lemmas and externally linked results are separate. See [scope and evidence](proofs/COVERAGE.md) and the [related public sources](proofs/related-public-results.md).
 
 ## Recheck the proofs
 

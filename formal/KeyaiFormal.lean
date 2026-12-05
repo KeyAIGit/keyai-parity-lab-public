@@ -27,3 +27,4 @@ import KeyaiFormal.ZetaTransfer
 import KeyaiFormal.SignWeights
 import KeyaiFormal.OrbitSeven.Statements
 import KeyaiFormal.OrbitSeven.OddProjection
+import KeyaiFormal.OrbitSeven.ExactSeven
