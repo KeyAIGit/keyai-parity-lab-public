@@ -4,6 +4,7 @@ These notes give fresh, AI-assisted expositions of mathematical results studied 
 
 | Topic | Mathematical question |
 | --- | --- |
+| [Coordinate observations and canonical parity](large-set-membership.md) | How accurate can arbitrary decisions on the ordinate be? How much bias can an interval, coordinate rectangle or multiplicative class carry? |
 | [Canonical scalar parity](canonical-scalar-parity.md) | Which algebraic degree and arithmetic depth are necessary for a rational function to return the canonical bit at every point including the identity? |
 | [Separating opposite triples](opposite-triples.md) | How large must a pole at infinity be to prescribe opposite values on two triples? |
 | [Symmetries on an odd cycle](symmetry.md) | What is lost when an observation identifies two points with opposite labels? How many exceptional points remain under a shifted reflection? |

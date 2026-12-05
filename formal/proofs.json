@@ -478,5 +478,97 @@
   {
     "statement": "OrbitSeven.AdaptiveEqualityAgreementBound",
     "proof": "OrbitSeven.FibreObservation.canonical_adaptive_equality_bound"
+  },
+  {
+    "statement": "OrbitSeven.LargeSetOrdinateBound",
+    "proof": "OrbitSeven.PairObservation.canonical_ordinate_membership_bound"
+  },
+  {
+    "statement": "OrbitSeven.LargeSetCellBound",
+    "proof": "OrbitSeven.PartitionDiscrepancy.smaller_class_bound"
+  },
+  {
+    "statement": "OrbitSeven.LargeSetEndpointSharpness",
+    "proof": "OrbitSeven.OrdinateReflection.Seven.three_endpoint_pairs"
+  },
+  {
+    "statement": "OrbitSeven.LargeSetToyExample",
+    "proof": "OrbitSeven.LargeSetScopeExample.best_agreements"
+  },
+  {
+    "statement": "OrbitSeven.LargeSetIntervalParameterBounds",
+    "proof": "OrbitSeven.IntervalParameters.standard_bounds"
+  },
+  {
+    "statement": "OrbitSeven.FieldIntervalMass",
+    "proof": "OrbitSeven.IntervalFourier.ft_nonzero_mass_le"
+  },
+  {
+    "statement": "OrbitSeven.OrdinateIntervalTransfer",
+    "proof": "OrbitSeven.IntervalDiscrepancy.single_interval"
+  },
+  {
+    "statement": "OrbitSeven.CoordinateRectangleTransfer",
+    "proof": "OrbitSeven.IntervalDiscrepancy.rectangle"
+  },
+  {
+    "statement": "OrbitSeven.StableCubicOrdinateScalar",
+    "proof": "OrbitSeven.CubicOrdinate.scalar_of_stable"
+  },
+  {
+    "statement": "OrbitSeven.CubicOrdinateProbability",
+    "proof": "OrbitSeven.CubicOrbitAgreement.ordinate_probability_le"
+  },
+  {
+    "statement": "OrbitSeven.StandardCubicOrdinateProbability",
+    "proof": "OrbitSeven.CubicOrbitAgreement.standard_ordinate_probability_lt"
+  },
+  {
+    "statement": "OrbitSeven.TernaryScoreEnvelope",
+    "proof": "OrbitSeven.TernaryClassDiscrepancy.ternary_envelope"
+  },
+  {
+    "statement": "OrbitSeven.SignedObservation.SignedMomentTransfer",
+    "proof": "OrbitSeven.SignedObservation.signed_moment"
+  },
+  {
+    "statement": "OrbitSeven.SignedObservation.SquareClassParameters",
+    "proof": "OrbitSeven.SignedObservation.square_class_parameters"
+  },
+  {
+    "statement": "OrbitSeven.CyclicSubsetMassBound",
+    "proof": "OrbitSeven.CyclicClassFourier.class_mass"
+  },
+  {
+    "statement": "OrbitSeven.CyclicSubsetTransferBound",
+    "proof": "OrbitSeven.CyclicClassFourier.class_transfer"
+  },
+  {
+    "statement": "OrbitSeven.LiteralStandardOrdinateProbability",
+    "proof": "OrbitSeven.StandardCubicModel.literal_ordinate_probability_lt"
+  },
+  {
+    "statement": "OrbitSeven.SignedObservation.IndicatorScoreTransfer",
+    "proof": "OrbitSeven.SignedObservation.indicator_score_transfer"
+  },
+  {
+    "statement": "OrbitSeven.OrderOnlyOrdinateProbability",
+    "proof": "OrbitSeven.StandardCubicModel.ordinate_probability_of_order"
+  },
+  {
+    "statement": "OrbitSeven.DigitFourier.OrdinateDigitAgreement",
+    "proof": "OrbitSeven.DigitFourier.ordinate_digit_agreement"
+  },
+  {
+    "statement": "OrbitSeven.BivariateFourierDiscrepancy",
+    "proof": "OrbitSeven.BivariateTransfer.discrepancy"
+  },
+  {
+    "statement": "OrbitSeven.PairedDigits.PairedDigitAgreement",
+    "proof": "OrbitSeven.PairedDigits.paired_digit_agreement"
+  },
+  {
+    "statement": "OrbitSeven.CellScore.CanonicalCellScore",
+    "proof": "OrbitSeven.CellScore.canonical_cell_score"
   }
 ]

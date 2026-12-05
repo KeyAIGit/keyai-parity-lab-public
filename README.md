@@ -2,10 +2,11 @@
 
 [Читать по-русски](READ_PROOFS_RU.md) · [Lean theorem index](formal/THEOREMS.md) · [Written proofs](proofs/README.md)
 
-This edition collects **120 formally checked results** and **eleven mathematical notes** from KeyAI ParityLab. Each entry in the [Lean index](formal/THEOREMS.md) points to its exact statement and proof. For a result that can be read without Lean, start with [what a symmetric observation can distinguish](proofs/symmetry.md). It proves that if a measurement gives the same value on two inputs with opposite labels, every decoder using only that measurement succeeds on exactly half the inputs in each uniformly sampled pair.
+This edition collects **143 formally checked results** and **twelve mathematical notes** from KeyAI ParityLab. Each entry in the [Lean index](formal/THEOREMS.md) points to its exact statement and proof. For a result that can be read without Lean, start with [what a symmetric observation can distinguish](proofs/symmetry.md). It proves that if a measurement gives the same value on two inputs with opposite labels, every decoder using only that measurement succeeds on exactly half the inputs in each uniformly sampled pair.
 
 | Topic | Start here |
 | --- | --- |
+| Coordinate observations and parity | [What the ordinate can tell us (Russian)](proofs/large-set-membership.md) · [Standard-curve theorem](formal/KeyaiFormal/OrbitSeven/OrderOnlyOrdinateStatement.lean) |
 | Canonical scalar parity | [Which rational formulas are ruled out?](proofs/canonical-scalar-parity.md) · [Checked statements](formal/KeyaiFormal/OrbitSeven/CanonicalParityStatements.lean) |
 | Elliptic interpolation on two disjoint sets | [Sharp minimum for finite and infinite rational point groups](proofs/opposite-triples.md#arbitrary-rational-point-groups) · [Lean classification](formal/KeyaiFormal/OrbitSeven/ArbitraryGroupMinimum.lean) · [Singular counterexample](formal/KeyaiFormal/OrbitSeven/SingularCounterexample.lean) |
 | Finite groups, symmetries and information lost by an observation | [Symmetry and exceptional points](proofs/symmetry.md), [signs on a walk](proofs/sign-weights.md), [orbit-invariant functions](formal/KeyaiFormal/StatementsOrbitInv.lean) |

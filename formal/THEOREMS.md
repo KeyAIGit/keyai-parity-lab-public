@@ -10,6 +10,10 @@ The source derives from the ParityLab formal tree. The edition preserves declara
 
 The exact bit at the identity is imposed through its local-ring residue. The results give lower bounds for rational field degree, expression depth and the number of successes, including a separate result for decisions based on rational equality tests. The numerical specialization assumes the public generator order given in SEC 2. [Types](KeyaiFormal/OrbitSeven/CanonicalParityStatements.lean) · [Bit values](KeyaiFormal/OrbitSeven/CanonicalBitEncoding.lean) · [Full distribution](KeyaiFormal/OrbitSeven/StandardAgreementThreshold.lean) · [Russian explanation](../proofs/canonical-scalar-parity.md)
 
+## Coordinate observations and agreement
+
+The literal short-curve theorem gives a strict upper bound on agreement for every Boolean function of the ordinate. Both denominators and all domain parameter hypotheses are explicit. The interval, rectangle and multiplicative-class Fourier theorems have explicit mixed-moment hypotheses. The written note supplies those hypotheses from published curve theorems. [Standard curve](KeyaiFormal/OrbitSeven/OrderOnlyOrdinateStatement.lean) · [Cubic symmetry](KeyaiFormal/OrbitSeven/CubicOrdinateStatements.lean) · [Reflection and partitions](KeyaiFormal/OrbitSeven/LargeSetStatements.lean) · [Intervals](KeyaiFormal/OrbitSeven/IntervalDiscrepancyStatements.lean) · [Coset classes](KeyaiFormal/OrbitSeven/CyclicClassFourierStatement.lean) · [Three-class score](KeyaiFormal/OrbitSeven/TernaryClassStatement.lean) · [Russian explanation](../proofs/large-set-membership.md)
+
 ## Identities for signs of least nonnegative residues under a cubic unit
 
 | Proposition | Proof |

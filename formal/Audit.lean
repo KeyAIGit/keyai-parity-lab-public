@@ -289,4 +289,73 @@ example : OrbitSeven.EqualityFlagAgreementBound := @OrbitSeven.FibreObservation.
 example : OrbitSeven.AdaptiveEqualityAgreementBound := @OrbitSeven.FibreObservation.canonical_adaptive_equality_bound
 #print axioms OrbitSeven.FibreObservation.canonical_adaptive_equality_bound
 
+example : OrbitSeven.LargeSetOrdinateBound := @OrbitSeven.PairObservation.canonical_ordinate_membership_bound
+#print axioms OrbitSeven.PairObservation.canonical_ordinate_membership_bound
+
+example : OrbitSeven.LargeSetCellBound := @OrbitSeven.PartitionDiscrepancy.smaller_class_bound
+#print axioms OrbitSeven.PartitionDiscrepancy.smaller_class_bound
+
+example : OrbitSeven.LargeSetEndpointSharpness := @OrbitSeven.OrdinateReflection.Seven.three_endpoint_pairs
+#print axioms OrbitSeven.OrdinateReflection.Seven.three_endpoint_pairs
+
+example : OrbitSeven.LargeSetToyExample := @OrbitSeven.LargeSetScopeExample.best_agreements
+#print axioms OrbitSeven.LargeSetScopeExample.best_agreements
+
+example : OrbitSeven.LargeSetIntervalParameterBounds := @OrbitSeven.IntervalParameters.standard_bounds
+#print axioms OrbitSeven.IntervalParameters.standard_bounds
+
+example : OrbitSeven.FieldIntervalMass := @OrbitSeven.IntervalFourier.ft_nonzero_mass_le
+#print axioms OrbitSeven.IntervalFourier.ft_nonzero_mass_le
+
+example : OrbitSeven.OrdinateIntervalTransfer := @OrbitSeven.IntervalDiscrepancy.single_interval
+#print axioms OrbitSeven.IntervalDiscrepancy.single_interval
+
+example : OrbitSeven.CoordinateRectangleTransfer := @OrbitSeven.IntervalDiscrepancy.rectangle
+#print axioms OrbitSeven.IntervalDiscrepancy.rectangle
+
+example : OrbitSeven.StableCubicOrdinateScalar := @OrbitSeven.CubicOrdinate.scalar_of_stable
+#print axioms OrbitSeven.CubicOrdinate.scalar_of_stable
+
+example : OrbitSeven.CubicOrdinateProbability := @OrbitSeven.CubicOrbitAgreement.ordinate_probability_le
+#print axioms OrbitSeven.CubicOrbitAgreement.ordinate_probability_le
+
+example : OrbitSeven.StandardCubicOrdinateProbability := @OrbitSeven.CubicOrbitAgreement.standard_ordinate_probability_lt
+#print axioms OrbitSeven.CubicOrbitAgreement.standard_ordinate_probability_lt
+
+example : OrbitSeven.TernaryScoreEnvelope := @OrbitSeven.TernaryClassDiscrepancy.ternary_envelope
+#print axioms OrbitSeven.TernaryClassDiscrepancy.ternary_envelope
+
+example : OrbitSeven.SignedObservation.SignedMomentTransfer := @OrbitSeven.SignedObservation.signed_moment
+#print axioms OrbitSeven.SignedObservation.signed_moment
+
+example : OrbitSeven.SignedObservation.SquareClassParameters := @OrbitSeven.SignedObservation.square_class_parameters
+#print axioms OrbitSeven.SignedObservation.square_class_parameters
+
+example : OrbitSeven.CyclicSubsetMassBound := @OrbitSeven.CyclicClassFourier.class_mass
+#print axioms OrbitSeven.CyclicClassFourier.class_mass
+
+example : OrbitSeven.CyclicSubsetTransferBound := @OrbitSeven.CyclicClassFourier.class_transfer
+#print axioms OrbitSeven.CyclicClassFourier.class_transfer
+
+example : OrbitSeven.LiteralStandardOrdinateProbability := @OrbitSeven.StandardCubicModel.literal_ordinate_probability_lt
+#print axioms OrbitSeven.StandardCubicModel.literal_ordinate_probability_lt
+
+example : OrbitSeven.SignedObservation.IndicatorScoreTransfer := @OrbitSeven.SignedObservation.indicator_score_transfer
+#print axioms OrbitSeven.SignedObservation.indicator_score_transfer
+
+example : OrbitSeven.OrderOnlyOrdinateProbability := @OrbitSeven.StandardCubicModel.ordinate_probability_of_order
+#print axioms OrbitSeven.StandardCubicModel.ordinate_probability_of_order
+
+example : OrbitSeven.DigitFourier.OrdinateDigitAgreement := @OrbitSeven.DigitFourier.ordinate_digit_agreement
+#print axioms OrbitSeven.DigitFourier.ordinate_digit_agreement
+
+example : OrbitSeven.BivariateFourierDiscrepancy := @OrbitSeven.BivariateTransfer.discrepancy
+#print axioms OrbitSeven.BivariateTransfer.discrepancy
+
+example : OrbitSeven.PairedDigits.PairedDigitAgreement := @OrbitSeven.PairedDigits.paired_digit_agreement
+#print axioms OrbitSeven.PairedDigits.paired_digit_agreement
+
+example : OrbitSeven.CellScore.CanonicalCellScore := @OrbitSeven.CellScore.canonical_cell_score
+#print axioms OrbitSeven.CellScore.canonical_cell_score
+
 end ParityLabAudit
