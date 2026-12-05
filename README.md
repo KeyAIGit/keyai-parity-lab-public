@@ -2,7 +2,7 @@
 
 [Читать по-русски](READ_PROOFS_RU.md) · [Lean theorem index](formal/THEOREMS.md) · [Written proofs](proofs/README.md)
 
-This edition collects **104 formally checked results** and **ten mathematical notes** from KeyAI ParityLab. Each entry in the [Lean index](formal/THEOREMS.md) points to its exact statement and proof. For a result that can be read without Lean, start with [what a symmetric observation can distinguish](proofs/symmetry.md). It proves that if a measurement gives the same value on two inputs with opposite labels, every decoder using only that measurement succeeds on exactly half the inputs in each uniformly sampled pair.
+This edition collects **105 formally checked results** and **ten mathematical notes** from KeyAI ParityLab. Each entry in the [Lean index](formal/THEOREMS.md) points to its exact statement and proof. For a result that can be read without Lean, start with [what a symmetric observation can distinguish](proofs/symmetry.md). It proves that if a measurement gives the same value on two inputs with opposite labels, every decoder using only that measurement succeeds on exactly half the inputs in each uniformly sampled pair.
 
 | Topic | Start here |
 | --- | --- |

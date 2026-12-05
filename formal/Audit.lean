@@ -241,4 +241,7 @@ example : OrbitSeven.NormalFieldMinimum := @OrbitSeven.PrescribedDivisors.normal
 example : OrbitSeven.WeightedProjectiveDivisor := @OrbitSeven.PointJets.weighted_projective_iff
 #print axioms OrbitSeven.PointJets.weighted_projective_iff
 
+example : OrbitSeven.SmoothFieldMinimum := @OrbitSeven.PrescribedDivisors.smooth_field_degree_minimum
+#print axioms OrbitSeven.PrescribedDivisors.smooth_field_degree_minimum
+
 end ParityLabAudit

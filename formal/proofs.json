@@ -414,5 +414,9 @@
   {
     "statement": "OrbitSeven.WeightedProjectiveDivisor",
     "proof": "OrbitSeven.PointJets.weighted_projective_iff"
+  },
+  {
+    "statement": "OrbitSeven.SmoothFieldMinimum",
+    "proof": "OrbitSeven.PrescribedDivisors.smooth_field_degree_minimum"
   }
 ]
