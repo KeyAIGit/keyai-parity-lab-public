@@ -570,5 +570,33 @@
   {
     "statement": "OrbitSeven.CellScore.CanonicalCellScore",
     "proof": "OrbitSeven.CellScore.canonical_cell_score"
+  },
+  {
+    "statement": "OrbitSeven.SingleWindow.SingleWindowAgreement",
+    "proof": "OrbitSeven.SingleWindow.single_window_agreement"
+  },
+  {
+    "statement": "OrbitSeven.StandardPairWindow32Agreement",
+    "proof": "OrbitSeven.WindowPairAgreement.window_pair32"
+  },
+  {
+    "statement": "OrbitSeven.BivariateBoolean.BivariateBooleanMass",
+    "proof": "OrbitSeven.BivariateBoolean.bivariate_boolean_mass"
+  },
+  {
+    "statement": "OrbitSeven.BucketPairTransfer.BucketPairAgreement",
+    "proof": "OrbitSeven.BucketPairTransfer.bucket_pair_agreement"
+  },
+  {
+    "statement": "OrbitSeven.SingleWindowSpectrum.SharpSingleWindowAgreement",
+    "proof": "OrbitSeven.SingleWindowSpectrum.sharp_single_window"
+  },
+  {
+    "statement": "OrbitSeven.SpectralWindow32Agreement",
+    "proof": "OrbitSeven.WindowWordAgreement.window32_lt"
+  },
+  {
+    "statement": "OrbitSeven.SpectralLow64Agreement",
+    "proof": "OrbitSeven.WindowWordAgreement.low64_lt"
   }
 ]

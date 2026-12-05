@@ -358,4 +358,25 @@ example : OrbitSeven.PairedDigits.PairedDigitAgreement := @OrbitSeven.PairedDigi
 example : OrbitSeven.CellScore.CanonicalCellScore := @OrbitSeven.CellScore.canonical_cell_score
 #print axioms OrbitSeven.CellScore.canonical_cell_score
 
+example : OrbitSeven.SingleWindow.SingleWindowAgreement := @OrbitSeven.SingleWindow.single_window_agreement
+#print axioms OrbitSeven.SingleWindow.single_window_agreement
+
+example : OrbitSeven.StandardPairWindow32Agreement := @OrbitSeven.WindowPairAgreement.window_pair32
+#print axioms OrbitSeven.WindowPairAgreement.window_pair32
+
+example : OrbitSeven.BivariateBoolean.BivariateBooleanMass := @OrbitSeven.BivariateBoolean.bivariate_boolean_mass
+#print axioms OrbitSeven.BivariateBoolean.bivariate_boolean_mass
+
+example : OrbitSeven.BucketPairTransfer.BucketPairAgreement := @OrbitSeven.BucketPairTransfer.bucket_pair_agreement
+#print axioms OrbitSeven.BucketPairTransfer.bucket_pair_agreement
+
+example : OrbitSeven.SingleWindowSpectrum.SharpSingleWindowAgreement := @OrbitSeven.SingleWindowSpectrum.sharp_single_window
+#print axioms OrbitSeven.SingleWindowSpectrum.sharp_single_window
+
+example : OrbitSeven.SpectralWindow32Agreement := @OrbitSeven.WindowWordAgreement.window32_lt
+#print axioms OrbitSeven.WindowWordAgreement.window32_lt
+
+example : OrbitSeven.SpectralLow64Agreement := @OrbitSeven.WindowWordAgreement.low64_lt
+#print axioms OrbitSeven.WindowWordAgreement.low64_lt
+
 end ParityLabAudit

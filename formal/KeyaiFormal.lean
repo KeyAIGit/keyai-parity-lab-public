@@ -79,3 +79,12 @@ import KeyaiFormal.OrbitSeven.DigitParameterBounds
 import KeyaiFormal.OrbitSeven.BivariateFourierDiscrepancy
 import KeyaiFormal.OrbitSeven.PairedDigitAgreement
 import KeyaiFormal.OrbitSeven.CanonicalCellScore
+import KeyaiFormal.OrbitSeven.SingleWindowAgreement
+import KeyaiFormal.OrbitSeven.WindowPairStatements
+import KeyaiFormal.OrbitSeven.WindowMassNumbers
+import KeyaiFormal.OrbitSeven.BivariateBooleanMass
+import KeyaiFormal.OrbitSeven.BlockFourierStretch
+import KeyaiFormal.OrbitSeven.BivariateBucketAgreement
+import KeyaiFormal.OrbitSeven.WindowSpectralColumn
+import KeyaiFormal.OrbitSeven.SharpSingleWindow
+import KeyaiFormal.OrbitSeven.WindowWordStatements
