@@ -53,3 +53,7 @@ For q=7 the free-pole result is checked directly in the function field. Take F=(
 На наклонной прямой минимум равен **ровно 7**, если у трёх точек различные абсциссы и все три ординаты ненулевые. Значения +1 на точках и −1 на противоположных достигаются функцией yB(x): достаточно взять многочлен степени до двух, для которого B(xᵢ)=1/yᵢ. Нижняя граница действует для любой функции, регулярной вне O. Если yᵢ=0, противоположная точка совпадает с исходной, и разделение невозможно при любом порядке полюса. Обе стороны этого утверждения проверены в Lean.
 
 [Exact statements](../formal/KeyaiFormal/OrbitSeven/Statements.lean) · [Proof of the projection and lower bound](../formal/KeyaiFormal/OrbitSeven/OddProjection.lean) · [Repository verification commands](../README.md#recheck-the-proofs)
+
+## Prescribing both values with a single allowed pole
+
+On a short Weierstrass curve in characteristic zero, prescribe values uᵢ and vᵢ at each pair (xᵢ,yᵢ), (xᵢ,−yᵢ), with distinct xᵢ. At yᵢ=0 their values must coincide. Interpolate (uᵢ+vᵢ)/2 at all abscissas by A and (uᵢ−vᵢ)/(2yᵢ) at the nonfixed pairs by B, taking the zero polynomial for empty data. The coordinate function A(x)+yB(x) gives the labels. The least allowable pole order is the maximum of 0, 2 deg A, and 3+2 deg B, omitting terms from zero polynomials. Every separator has this decomposition, and each component has degree at least that of the corresponding interpolant. [Exact statement and proof](../formal/KeyaiFormal/OrbitSeven/TwoSidedInterpolation.lean)

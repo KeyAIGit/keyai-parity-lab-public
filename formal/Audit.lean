@@ -211,4 +211,7 @@ example : OrbitSeven.BalancedMinimum := @OrbitSeven.BalancedFibres.zero_sum_mini
 example : OrbitSeven.CosetPoleLength := @OrbitSeven.prime_coset_pole_length
 #print axioms OrbitSeven.prime_coset_pole_length
 
+example : OrbitSeven.TwoSidedMinimum := @OrbitSeven.two_sided_interpolation_exact
+#print axioms OrbitSeven.two_sided_interpolation_exact
+
 end ParityLabAudit

@@ -234,3 +234,7 @@ For every prime q≥5, separating the two index-two multiplicative cosets of ind
 For two disjoint nonempty sets of m distinct affine points whose sums are both the identity, the minimum map degree is exactly m. The result applies to any two distinct cosets of any nontrivial multiplicative subgroup of a prime field. A finite rational fibre gives the general lower bound. For the index-two case there is also a sharp result counting affine poles with multiplicity among functions regular at O. [Statements](KeyaiFormal/OrbitSeven/FibreStatements.lean) · [Balanced sets and arbitrary cosets](KeyaiFormal/OrbitSeven/BalancedFibres.lean) · [Pole length](KeyaiFormal/OrbitSeven/PoleLengthMinimum.lean)
 
 The four coordinate-level types and their hypotheses are in [Statements.lean](KeyaiFormal/OrbitSeven/Statements.lean). The [mathematical note](../proofs/opposite-triples.md) explains why the position of the pole matters.
+
+### Arbitrary paired labels
+
+The two interpolating polynomials for the even and odd parts determine the least allowed order at infinity. Their degrees carry weights two and two with a shift of three for the odd part. At a point fixed by negation the labels must agree. [Statement](KeyaiFormal/OrbitSeven/TwoSidedStatements.lean) · [Proof](KeyaiFormal/OrbitSeven/TwoSidedInterpolation.lean)

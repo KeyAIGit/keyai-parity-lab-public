@@ -374,5 +374,9 @@
   {
     "statement": "OrbitSeven.CosetPoleLength",
     "proof": "OrbitSeven.prime_coset_pole_length"
+  },
+  {
+    "statement": "OrbitSeven.TwoSidedMinimum",
+    "proof": "OrbitSeven.two_sided_interpolation_exact"
   }
 ]

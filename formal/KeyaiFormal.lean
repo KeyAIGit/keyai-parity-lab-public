@@ -48,3 +48,4 @@ import KeyaiFormal.OrbitSeven.FibreStatements
 import KeyaiFormal.OrbitSeven.PoleLengthMinimum
 import KeyaiFormal.OrbitSeven.BalancedFibres
 import KeyaiFormal.OrbitSeven.CosetTransport
+import KeyaiFormal.OrbitSeven.TwoSidedStatements
