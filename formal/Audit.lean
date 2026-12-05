@@ -178,4 +178,16 @@ example : OrbitSeven.NonzeroJMinimum := @OrbitSeven.nonzero_j_exact_seven
 example : OrbitSeven.GeometricPoleCounts := @OrbitSeven.geometric_counts
 #print axioms OrbitSeven.geometric_counts
 
+example : OrbitSeven.MarkingIndependent := @OrbitSeven.orbitSeparator_generator_iff
+#print axioms OrbitSeven.orbitSeparator_generator_iff
+
+example : OrbitSeven.MarkingBaseChange := @OrbitSeven.orbitSeparator_baseChange_iff
+#print axioms OrbitSeven.orbitSeparator_baseChange_iff
+
+example : OrbitSeven.OrderedMinimum := @OrbitSeven.ordered_minimum_seven
+#print axioms OrbitSeven.ordered_minimum_seven
+
+example : OrbitSeven.RationalLineCount := @OrbitSeven.ncard_rational_exceptional
+#print axioms OrbitSeven.ncard_rational_exceptional
+
 end ParityLabAudit

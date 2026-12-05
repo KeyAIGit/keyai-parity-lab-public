@@ -330,5 +330,21 @@
   {
     "statement": "OrbitSeven.GeometricPoleCounts",
     "proof": "OrbitSeven.geometric_counts"
+  },
+  {
+    "statement": "OrbitSeven.MarkingIndependent",
+    "proof": "OrbitSeven.orbitSeparator_generator_iff"
+  },
+  {
+    "statement": "OrbitSeven.MarkingBaseChange",
+    "proof": "OrbitSeven.orbitSeparator_baseChange_iff"
+  },
+  {
+    "statement": "OrbitSeven.OrderedMinimum",
+    "proof": "OrbitSeven.ordered_minimum_seven"
+  },
+  {
+    "statement": "OrbitSeven.RationalLineCount",
+    "proof": "OrbitSeven.ncard_rational_exceptional"
   }
 ]

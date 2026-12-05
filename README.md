@@ -2,7 +2,7 @@
 
 [Читать по-русски](READ_PROOFS_RU.md) · [Lean theorem index](formal/THEOREMS.md) · [Written proofs](proofs/README.md)
 
-This edition collects **83 formally checked results** and **ten mathematical notes** from KeyAI ParityLab. Each entry in the [Lean index](formal/THEOREMS.md) points to its exact statement and proof. For a result that can be read without Lean, start with [what a symmetric observation can distinguish](proofs/symmetry.md). It proves that if a measurement gives the same value on two inputs with opposite labels, every decoder using only that measurement succeeds on exactly half the inputs in each uniformly sampled pair.
+This edition collects **87 formally checked results** and **ten mathematical notes** from KeyAI ParityLab. Each entry in the [Lean index](formal/THEOREMS.md) points to its exact statement and proof. For a result that can be read without Lean, start with [what a symmetric observation can distinguish](proofs/symmetry.md). It proves that if a measurement gives the same value on two inputs with opposite labels, every decoder using only that measurement succeeds on exactly half the inputs in each uniformly sampled pair.
 
 | Topic | Start here |
 | --- | --- |
@@ -13,7 +13,7 @@ This edition collects **83 formally checked results** and **ten mathematical not
 
 ## How much of the lab this covers
 
-We examined the four research repository branch tips. The pinned research tree contained 109 named final statements in its formal audit. This collection publishes 73 of them, including the four orbit-invariance proofs in the first release. Three additional theorems formalize an earlier written observation about signs. Seven further results determine pole-order bounds and classify the eight order-seven subgroups of a smooth short curve with j=0 over an algebraically closed field of characteristic zero. Several notes contain multiple propositions. Counts of written notes, helper lemmas and externally linked results are separate. See [scope and evidence](proofs/COVERAGE.md) and the [related public sources](proofs/related-public-results.md).
+We examined the four research repository branch tips. The pinned research tree contained 109 named final statements in its formal audit. This collection publishes 73 of them, including the four orbit-invariance proofs in the first release. Three additional theorems formalize an earlier written observation about signs. The elliptic-curve series determines the pole minimum for each marked subgroup and how the answer depends on the ground field. On a smooth short curve with j=0 over an algebraically closed field of characteristic zero the two thresholds occur on two and six subgroups, respectively. Several notes contain multiple propositions. Counts of written notes, helper lemmas and externally linked results are separate. See [scope and evidence](proofs/COVERAGE.md) and the [related public sources](proofs/related-public-results.md).
 
 ## Recheck the proofs
 
